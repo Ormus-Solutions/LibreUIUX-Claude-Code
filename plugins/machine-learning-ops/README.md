@@ -2,6 +2,15 @@
 
 > End-to-end MLOps tooling for data science, model engineering, and production ML pipeline orchestration.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install machine-learning-ops@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install machine-learning-ops@libreuiux`.
+
 ## Overview
 
 This plugin covers the full machine learning lifecycle from data analysis and feature engineering through model training, deployment, and monitoring. It coordinates three specialized agents (data scientist, ML engineer, MLOps engineer) via a multi-agent pipeline command, supported by a detailed skill for building reproducible ML workflows with experiment tracking, model serving, and automated retraining.

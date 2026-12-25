@@ -1,6 +1,6 @@
 # LibreUIUX Plugins Catalog
 
-> Comprehensive catalog of 70 plugins for Claude Code development workflows.
+> Comprehensive catalog of 71 plugins for Claude Code development workflows.
 
 **Last Updated**: 2025-12-27
 
@@ -10,9 +10,9 @@
 
 | Metric | Count |
 |--------|-------|
-| **Total Plugins** | 70 |
+| **Total Plugins** | 71 |
 | **With Skills** | 24 |
-| **With Agents** | 68 |
+| **With Agents** | 67 |
 | **With Commands** | 37 |
 | **With READMEs** | 2 (+5 key ones added) |
 
@@ -135,7 +135,7 @@
 
 | Plugin | Skills | Agents | Commands | Description |
 |--------|:------:|:------:|:--------:|-------------|
-| **llm-application-dev** | 4 | 1 | 1 | RAG, prompt engineering, LangChain |
+| **llm-application-dev** | 5 | 1 | 1 | RAG, prompt engineering, LangChain |
 | **machine-learning-ops** | 1 | 1 | 1 | MLOps, model deployment |
 | **vibe-coding** | - | 1 | 1 | AI-assisted rapid prototyping |
 
@@ -148,13 +148,14 @@
 | **seo-technical-optimization** | - | 1 | - | Meta tags, structure, schema |
 | **content-marketing** | - | 1 | - | Content strategy, marketing |
 
-### Design & UX (3 plugins)
+### Design & UX (4 plugins)
 
 | Plugin | Skills | Agents | Commands | Description |
 |--------|:------:|:------:|:--------:|-------------|
-| **design-mastery** | 4 | 1 | 1 | Timeless design principles, masters |
+| **design-mastery** | 5 | 1 | 1 | Timeless design principles, masters |
 | **archetypal-alchemy** | 3 | 1 | 1 | Jungian archetypes + Tarot for UI |
 | **accessibility-compliance** | - | 1 | 1 | WCAG, accessibility audits |
+| **libreuiux-hooks** | - | - | - | Optional hooks for UI projects: one line of stack context at session start, a confirmation prompt before editing secrets files, and accessibility and design-system hints after UI file edits. |
 
 ### Domain-Specific (8 plugins)
 
@@ -236,14 +237,14 @@ payment-processing       # PCI compliance (4 skills)
 
 ```bash
 # Plugins to install:
-llm-application-dev      # RAG, prompt engineering (4 skills)
+llm-application-dev      # RAG, prompt engineering (5 skills)
 machine-learning-ops     # MLOps (1 skill)
 python-development       # Python patterns (5 skills)
 data-engineering
 vibe-coding
 ```
 
-**Skills included**: 10 | **Agents**: 5 | **Commands**: 4
+**Skills included**: 12 | **Agents**: 5 | **Commands**: 4
 
 ---
 
@@ -252,13 +253,13 @@ vibe-coding
 
 ```bash
 # Plugins to install:
-design-mastery           # Design principles (4 skills)
+design-mastery           # Design principles (5 skills)
 archetypal-alchemy       # Archetypal design (3 skills)
 accessibility-compliance # WCAG compliance
 frontend-mobile-development
 ```
 
-**Skills included**: 7 | **Agents**: 4 | **Commands**: 3
+**Skills included**: 8 | **Agents**: 4 | **Commands**: 3
 
 ---
 
@@ -394,10 +395,10 @@ This section identifies overlapping plugins that could potentially be consolidat
 | javascript-typescript | 4 | javascript-testing, typescript-advanced-types, modern-javascript, nodejs-backend-patterns |
 | observability-monitoring | 4 | distributed-tracing, slo-implementation, grafana-dashboards, prometheus-configuration |
 | framework-migration | 4 | database-migration, dependency-upgrade, react-modernization, angular-migration |
-| llm-application-dev | 4 | rag-implementation, prompt-engineering-patterns, langchain-architecture, llm-evaluation |
+| llm-application-dev | 5 | rag-implementation, prompt-engineering-patterns, langchain-architecture, llm-evaluation, prompt-engineering-ui |
 | blockchain-web3 | 4 | solidity-security, web3-testing, nft-standards, defi-protocol-templates |
 | payment-processing | 4 | billing-automation, pci-compliance, paypal-integration, stripe-integration |
-| design-mastery | 4 | design-principles, brand-systems, design-movements, design-masters |
+| design-mastery | 5 | design-principles, brand-systems, design-movements, design-masters, premium-saas-design |
 | shell-scripting | 3 | bats-testing-patterns, shellcheck-configuration, bash-defensive-patterns |
 | archetypal-alchemy | 3 | archetypal-combinations, major-arcana, jungian-archetypes |
 | database-design | 1 | postgresql |
@@ -443,10 +444,10 @@ Skills provide detailed reference knowledge that Claude uses automatically:
 7. **javascript-typescript** - 4 skills
 8. **observability-monitoring** - 4 skills
 9. **framework-migration** - 4 skills
-10. **llm-application-dev** - 4 skills
+10. **llm-application-dev** - 5 skills
 11. **blockchain-web3** - 4 skills
 12. **payment-processing** - 4 skills
-13. **design-mastery** - 4 skills
+13. **design-mastery** - 5 skills
 14. **shell-scripting** - 3 skills
 15. **archetypal-alchemy** - 3 skills
 
@@ -473,7 +474,7 @@ tdd-workflows, team-collaboration, unit-testing, vibe-coding
 
 Agents provide specialized assistant personas:
 
-All 68 plugins include at least one agent (except developer-essentials which is skills-only).
+67 of the 71 plugins include at least one agent. The four without one are developer-essentials, mcp-integrations and vibe-coding (skills only) and libreuiux-hooks (hooks only).
 
 ---
 
@@ -511,4 +512,4 @@ All 68 plugins include at least one agent (except developer-essentials which is 
 
 ---
 
-*Catalog generated from analysis of 70 plugins in LibreUIUX-Claude-Code*
+*Catalog generated from analysis of 71 plugins in LibreUIUX-Claude-Code*

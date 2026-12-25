@@ -2,6 +2,15 @@
 
 > Agents and a command for automated test generation, debugging, and AI-powered test automation across languages and frameworks.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install unit-testing@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install unit-testing@libreuiux`.
+
 ## Overview
 
 This plugin provides core testing infrastructure used both directly and by other plugins (notably tdd-workflows). It includes a test automation agent with deep expertise in modern frameworks, AI-powered testing, and self-healing tests, a debugger agent for root cause analysis, and a command for automated unit test generation from code analysis. Use this plugin when writing tests, debugging failures, setting up test automation infrastructure, or generating test coverage for existing code.
@@ -27,7 +36,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install unit-testing
+claude plugin install unit-testing@libreuiux
 ```
 
 Generate tests for a file or module:

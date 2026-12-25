@@ -2,6 +2,15 @@
 
 > Firmware and driver development for ARM Cortex-M microcontrollers with safety-critical embedded patterns.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install arm-cortex-microcontrollers@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install arm-cortex-microcontrollers@libreuiux`.
+
 ## Overview
 
 This plugin provides deep embedded systems expertise for ARM Cortex-M platforms including Teensy 4.x (i.MX RT1062, Cortex-M7), STM32 (F4/F7/H7), nRF52 (Nordic BLE), and SAMD (Microchip). It delivers complete, compilable firmware and driver modules with emphasis on correctness, determinism, and safety-critical patterns. Use it when writing peripheral drivers, implementing interrupt-driven I/O, working with DMA and cache coherency, or architecting embedded software for any Cortex-M target.
@@ -15,7 +24,7 @@ This plugin provides deep embedded systems expertise for ARM Cortex-M platforms 
 ## Usage
 
 ```bash
-claude plugin install arm-cortex-microcontrollers
+claude plugin install arm-cortex-microcontrollers@libreuiux
 ```
 
 Example interactions:

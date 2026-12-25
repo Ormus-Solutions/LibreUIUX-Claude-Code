@@ -2,6 +2,15 @@
 
 > Comprehensive backend engineering with architecture patterns, TDD orchestration, Temporal workflows, and API design principles.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install backend-development@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install backend-development@libreuiux`.
+
 ## Overview
 
 This plugin is the most extensive backend engineering toolkit in the collection. It provides four specialized agents covering system architecture, GraphQL federation, test-driven development governance, and Temporal workflow orchestration, backed by five skill modules with reference implementations for API design, architecture patterns, microservices, Temporal testing, and workflow orchestration. Use it for building production backend systems, establishing TDD practices across teams, implementing distributed workflows, or applying proven architecture patterns like Clean Architecture and Hexagonal Architecture.
@@ -37,7 +46,7 @@ This plugin is the most extensive backend engineering toolkit in the collection.
 ## Usage
 
 ```bash
-claude plugin install backend-development
+claude plugin install backend-development@libreuiux
 ```
 
 Example workflows:

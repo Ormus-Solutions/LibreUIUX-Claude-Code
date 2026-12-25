@@ -2,6 +2,15 @@
 
 > Error classification, observability setup, and AI-powered smart debugging for systematic issue resolution.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install error-diagnostics@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install error-diagnostics@libreuiux`.
+
 ## Overview
 
 The error-diagnostics plugin provides agents and commands for structured error diagnosis and resolution. Use it when you need to classify and analyze errors systematically, set up observability infrastructure (logging, tracing, monitoring), or run an AI-assisted debugging workflow that triages issues, generates ranked hypotheses, and validates fixes. It shares some agents with the error-debugging plugin but includes the smart-debug command for a more automated debugging experience.

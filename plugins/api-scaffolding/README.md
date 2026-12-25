@@ -2,6 +2,15 @@
 
 > Production-ready API project generation for FastAPI, Django, and GraphQL with framework-specific best practices.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install api-scaffolding@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install api-scaffolding@libreuiux`.
+
 ## Overview
 
 This plugin provides specialized agents and templates for scaffolding new API projects from scratch. It covers the full spectrum of backend API frameworks -- from FastAPI's async-first approach to Django's batteries-included philosophy to GraphQL's federated schema design -- plus a general-purpose backend architect for technology-agnostic service design. Use it when starting a new backend project or when you need framework-specific expertise for API development decisions.
@@ -34,7 +43,7 @@ Choosing the right agent depends on your framework and project requirements:
 ## Usage
 
 ```bash
-claude plugin install api-scaffolding
+claude plugin install api-scaffolding@libreuiux
 ```
 
 Start a new project:

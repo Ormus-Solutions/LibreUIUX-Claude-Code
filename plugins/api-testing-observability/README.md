@@ -2,6 +2,15 @@
 
 > API documentation generation, mock server creation, and developer experience tooling for API lifecycle management.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install api-testing-observability@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install api-testing-observability@libreuiux`.
+
 ## Overview
 
 This plugin covers the testing and documentation side of API development. It provides an AI-powered documentation specialist for creating interactive developer portals with OpenAPI 3.1, SDK generation, and migration guides, alongside a comprehensive mock server framework for parallel development and testing. Use it when you need to document existing APIs, generate client SDKs, create mock services for frontend teams, or establish contract testing workflows.
@@ -39,7 +48,7 @@ The api-mock command provides a stateful mock server framework built on FastAPI:
 ## Usage
 
 ```bash
-claude plugin install api-testing-observability
+claude plugin install api-testing-observability@libreuiux
 ```
 
 Example workflows:

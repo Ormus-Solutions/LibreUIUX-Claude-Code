@@ -2,6 +2,15 @@
 
 > Agents and commands for executing zero-downtime database migrations with observability, CDC pipelines, and production-safe rollback strategies.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install database-migrations@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install database-migrations@libreuiux`.
+
 ## Overview
 
 The Database Migrations plugin provides the operational expertise needed to safely evolve database schemas in production environments. It covers the full migration lifecycle: planning and scripting zero-downtime migrations, monitoring execution with real-time observability, setting up Change Data Capture (CDC) pipelines, and managing cloud database operations. Use this plugin when adding columns to high-traffic tables, migrating between database platforms, deploying schema changes with zero downtime, or needing real-time migration monitoring with anomaly detection.

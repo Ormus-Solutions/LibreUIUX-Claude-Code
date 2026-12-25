@@ -2,6 +2,15 @@
 
 > Agents and commands for code review, PR enhancement, team onboarding, and end-to-end git workflow orchestration with quality gates.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install git-pr-workflows@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install git-pr-workflows@libreuiux`.
+
 ## Overview
 
 This plugin streamlines the entire git workflow from code review through pull request creation and team onboarding. It combines AI-powered code analysis with structured PR descriptions, automated review checklists, and multi-agent orchestration for Conventional Commits, testing, and deployment readiness. Use it when reviewing code, creating pull requests, onboarding new team members, or establishing consistent git practices across a team.

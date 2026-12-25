@@ -2,6 +2,15 @@
 
 > Specialized agents and commands for building modern React, Next.js, and cross-platform mobile applications.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install frontend-mobile-development@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install frontend-mobile-development@libreuiux`.
+
 ## Overview
 
 This plugin provides expert-level assistance for frontend web development and mobile app development. It covers the full spectrum from React 19 and Next.js 15 web applications to cross-platform mobile development with React Native, Flutter, and native iOS/Android. Use it when building UI components, implementing responsive layouts, developing mobile apps, or scaffolding new component architectures.

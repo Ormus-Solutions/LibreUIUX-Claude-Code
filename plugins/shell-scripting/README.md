@@ -2,6 +2,15 @@
 
 > Agents and skills for production-grade Bash and POSIX shell scripting with defensive patterns, testing, and static analysis.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install shell-scripting@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install shell-scripting@libreuiux`.
+
 ## Overview
 
 This plugin provides comprehensive support for writing robust, portable shell scripts. It covers both Bash-specific development (with modern Bash 5.x features) and strict POSIX sh scripting for maximum cross-platform portability. The included skills teach defensive programming patterns, Bats testing workflows, and ShellCheck configuration. Use this plugin when building automation scripts, CI/CD pipelines, system utilities, or any shell-based tooling that needs to be reliable and maintainable.
@@ -31,7 +40,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install shell-scripting
+claude plugin install shell-scripting@libreuiux
 ```
 
 The agents activate proactively when working with shell scripts. The skills provide reference material that Claude uses when writing defensive patterns, setting up tests, or configuring linting infrastructure.
