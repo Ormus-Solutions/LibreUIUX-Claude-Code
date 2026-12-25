@@ -460,9 +460,6 @@ class OrderRepository:
 
 ## Resources
 
-- **references/clean-architecture-guide.md**: Detailed layer breakdown
-- **references/hexagonal-architecture-guide.md**: Ports and adapters patterns
-- **references/ddd-tactical-patterns.md**: Entities, value objects, aggregates
 - **assets/clean-architecture-template/**: Complete project structure
 - **assets/ddd-examples/**: Domain modeling examples
 

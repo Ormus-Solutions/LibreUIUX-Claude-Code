@@ -85,7 +85,6 @@ stages = [
 ]
 
 # 2. Configure dependencies
-# See assets/pipeline-dag.yaml.template for full example
 ```
 
 ### Production Workflow
@@ -184,7 +183,6 @@ Start with the basics and gradually add complexity:
 ### Batch Training Pipeline
 
 ```yaml
-# See assets/pipeline-dag.yaml.template
 stages:
   - name: data_preparation
     dependencies: []
@@ -201,7 +199,6 @@ stages:
 ```python
 # Stream processing for real-time features
 # Combined with batch training
-# See references/data-preparation.md
 ```
 
 ### Continuous Training
@@ -209,7 +206,6 @@ stages:
 ```python
 # Automated retraining on schedule
 # Triggered by data drift detection
-# See references/model-training.md
 ```
 
 ## Troubleshooting
