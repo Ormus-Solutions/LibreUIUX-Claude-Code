@@ -3,9 +3,9 @@
 > Build production-grade AI applications with RAG, prompt engineering, and LLM orchestration.
 
 **LLM Application Dev** provides:
-- **4 Skills** - RAG, prompt engineering, LangChain, LLM evaluation
-- **1 Agent** - LLM application architect
-- **1 Command** - RAG project scaffolding
+- **5 Skills** - RAG, prompt engineering, prompt engineering for UI, LangChain, LLM evaluation
+- **2 Agents** - AI engineer, prompt engineer
+- **3 Commands** - AI assistant, LangChain agent, prompt optimization
 
 **Result**: AI-powered applications that are accurate, reliable, and maintainable.
 
@@ -24,19 +24,19 @@ Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Cla
 
 ### Invoke the Agent
 ```
-@llm-architect design a RAG system for internal documentation
-@llm-architect review my prompt for edge cases
-@llm-architect suggest evaluation metrics for this chatbot
+@ai-engineer design a RAG system for internal documentation
+@prompt-engineer review my prompt for edge cases
+@ai-engineer suggest evaluation metrics for this chatbot
 ```
 
 ### Use Commands
 ```
-/rag-scaffold document-qa --vector-db pinecone
+/llm-application-dev:ai-assistant document Q&A assistant for internal documentation
 ```
 
 ---
 
-## The 4 Skills
+## The 5 Skills
 
 ### 1. RAG Implementation
 > Build knowledge-grounded AI that cites sources
@@ -163,6 +163,20 @@ agent = create_react_agent(llm, tools, prompt)
 
 ---
 
+### 5. Prompt Engineering for UI
+> Get consistent UI output from an LLM
+
+Prompt patterns for UI generation: stating design intent precisely, component specification formats, few-shot examples, and structured refinement loops.
+
+**Core Patterns:**
+1. **The Component Contract**
+2. **Design Token Injection**
+3. **Visual Reference Chain**
+4. **State Machine Specification**
+5. **Constraint-First Prompting**
+
+---
+
 ## Plugin Structure
 
 ```
@@ -176,14 +190,19 @@ llm-application-dev/
 │   │   └── SKILL.md                       # Prompt patterns
 │   ├── langchain-architecture/
 │   │   └── SKILL.md                       # LangChain patterns
-│   └── llm-evaluation/
-│       └── SKILL.md                       # Evaluation patterns
+│   ├── llm-evaluation/
+│   │   └── SKILL.md                       # Evaluation patterns
+│   └── prompt-engineering-ui/
+│       └── SKILL.md                       # Prompt patterns for UI generation
 │
 ├── commands/                              # Slash commands
-│   └── rag-scaffold.md                    # RAG project setup
+│   ├── ai-assistant.md                    # AI assistant or chatbot
+│   ├── langchain-agent.md                 # LangChain or LangGraph agent
+│   └── prompt-optimize.md                 # Prompt optimization
 │
 └── agents/                                # Specialist agents
-    └── llm-architect.md                   # LLM application expert
+    ├── ai-engineer.md                     # LLM applications and RAG
+    └── prompt-engineer.md                 # Prompt design
 ```
 
 ---
@@ -194,7 +213,7 @@ llm-application-dev/
 ```
 User: Design a RAG system for our internal wiki
 
-@llm-architect:
+@ai-engineer:
 1. Ingestion Pipeline
    - Crawl wiki pages
    - Chunk by headings/sections
@@ -217,7 +236,7 @@ User: Design a RAG system for our internal wiki
 ```
 User: My classification prompt is inconsistent
 
-@llm-architect:
+@prompt-engineer:
 1. Add few-shot examples (3-5)
 2. Specify output format explicitly
 3. Add edge case handling
@@ -232,7 +251,7 @@ After: 92% accuracy
 ```
 User: How do I evaluate my chatbot quality?
 
-@llm-architect:
+@ai-engineer:
 1. Define metrics
    - Relevance: LLM-as-judge scoring
    - Faithfulness: Check against sources
