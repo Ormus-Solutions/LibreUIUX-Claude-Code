@@ -2,6 +2,15 @@
 
 > Expert agents for Java, Scala, and C# development covering enterprise architecture, functional programming, and modern language features.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install jvm-languages@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install jvm-languages@libreuiux`.
+
 ## Overview
 
 This plugin provides specialized expertise for three major managed-language ecosystems. The Java agent covers modern Java 21+ with virtual threads, Spring Boot 3.x, and GraalVM native images. The Scala agent handles enterprise functional programming with Cats Effect, ZIO, Apache Pekko, and Spark. The C# agent focuses on modern .NET development with ASP.NET Core, Entity Framework, and Blazor. Use these agents when building enterprise applications, microservices, distributed systems, or high-performance backend services on the JVM or .NET runtime.

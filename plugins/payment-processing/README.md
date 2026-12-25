@@ -2,6 +2,15 @@
 
 > Secure payment integration with Stripe, PayPal, PCI compliance, and automated billing/subscription management.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install payment-processing@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install payment-processing@libreuiux`.
+
 ## Overview
 
 This plugin covers secure payment processing from integration through compliance. It includes a payment integration specialist agent and four skills addressing Stripe checkout flows, PayPal integration, PCI DSS compliance requirements, and automated billing with subscription lifecycle management. The focus is on minimizing PCI scope through tokenization while building robust, production-ready payment systems.

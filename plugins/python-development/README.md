@@ -11,6 +11,15 @@
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install python-development@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install python-development@libreuiux`.
+
 ## Quick Start
 
 ### Invoke the Agent

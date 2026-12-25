@@ -2,6 +2,15 @@
 
 > Cloud architecture design and configuration validation for multi-cloud infrastructure, FinOps, and secure deployments.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install deployment-validation@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install deployment-validation@libreuiux`.
+
 ## Overview
 
 The deployment-validation plugin combines a cloud architecture agent with a configuration validation command to ensure your infrastructure is well-designed, correctly configured, and secure across all environments. Use it when planning cloud architecture on AWS/Azure/GCP, validating configuration files for correctness and security, implementing FinOps cost optimization, or ensuring configuration consistency between development, staging, and production environments.

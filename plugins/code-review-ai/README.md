@@ -2,6 +2,15 @@
 
 > An AI-powered code review agent and command for automated, multi-layered code analysis integrated with modern static analysis tools.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install code-review-ai@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install code-review-ai@libreuiux`.
+
 ## Overview
 
 The Code Review AI plugin provides a streamlined, AI-first approach to code review. It combines an architectural review agent with a comprehensive automated review command that integrates AI tools (GitHub Copilot, Qodo, Claude, GPT) alongside battle-tested static analysis platforms (SonarQube, CodeQL, Semgrep). Use this plugin when you need fast, thorough pull request reviews that cover security, performance, architecture, maintainability, and testing concerns across 30+ programming languages.

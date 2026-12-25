@@ -2,6 +2,15 @@
 
 > AI-powered code review, test automation, and performance engineering for comprehensive quality assurance.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install performance-testing-review@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install performance-testing-review@libreuiux`.
+
 ## Overview
 
 This plugin combines performance engineering expertise with AI-assisted code review and test automation. Two specialized agents handle performance optimization and intelligent test generation respectively, while two commands provide single-agent and multi-agent code review workflows that integrate static analysis (SonarQube, CodeQL, Semgrep) with LLM-powered contextual review across 30+ languages.

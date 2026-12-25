@@ -2,6 +2,15 @@
 
 > Root cause analysis, developer experience optimization, and AI-assisted smart debugging workflows.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install debugging-toolkit@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install debugging-toolkit@libreuiux`.
+
 ## Overview
 
 The debugging-toolkit plugin provides agents and a command for systematic debugging and developer experience improvement. Use it when encountering errors, test failures, or unexpected behavior that needs root cause analysis, or when you want to reduce development friction through better tooling, workflows, and automation. The smart-debug command orchestrates a comprehensive AI-powered debugging workflow from triage through fix validation.

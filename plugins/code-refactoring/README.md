@@ -2,6 +2,15 @@
 
 > Agents and commands for modernizing legacy code, managing technical debt, and performing structured refactoring with context preservation.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install code-refactoring@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install code-refactoring@libreuiux`.
+
 ## Overview
 
 The Code Refactoring plugin provides specialized tools for transforming and modernizing codebases safely. It combines a legacy modernization agent with commands for clean code refactoring, technical debt management, and context restoration across sessions. Use this plugin when migrating frameworks, decomposing monoliths, updating dependencies, or systematically improving code quality in existing projects.

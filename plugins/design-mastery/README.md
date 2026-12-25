@@ -11,6 +11,15 @@
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install design-mastery@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install design-mastery@libreuiux`.
+
 ## Quick Start
 
 ### Apply Design Principles

@@ -2,6 +2,15 @@
 
 > Secure backend coding practices for input validation, authentication, API security, and vulnerability prevention.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install data-validation-suite@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install data-validation-suite@libreuiux`.
+
 ## Overview
 
 The data-validation-suite plugin provides a specialized agent for writing security-first backend code. Use it when implementing input validation frameworks, building authentication systems, securing APIs, hardening database access, or fixing security vulnerabilities in backend services. It focuses on hands-on secure coding rather than high-level audits, covering OWASP Top 10 prevention, CSRF protection, and secrets management.
