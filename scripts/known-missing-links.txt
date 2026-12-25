@@ -1,0 +1,56 @@
+# Links that were already broken when scripts/check-links.py was added.
+# The check counts these as known and fails on any broken link that is not here.
+# One entry per line: the file, a tab, the link target as written in the file.
+# When a target is written, remove its lines; the check prints a note for
+# every entry that is no longer broken.
+
+# Open issue 6: the two intermediate examples the README links to.
+README.md	./intermediate/examples/ecommerce-product/
+README.md	./intermediate/examples/saas-dashboard/
+
+# Open issues 7, 8 and 12: the advanced guides the README links to.
+README.md	./advanced/mcp-servers/chrome-devtools/
+README.md	./advanced/slash-commands/
+
+# No issue tracks these yet.
+advanced/README.md	./automation/accessibility.md
+advanced/README.md	./automation/ci-cd.md
+advanced/README.md	./automation/component-generator.md
+advanced/README.md	./automation/design-system-enforcement.md
+advanced/README.md	./automation/design-tokens.md
+advanced/README.md	./automation/figma-integration.md
+advanced/README.md	./automation/visual-testing.md
+advanced/README.md	./examples/component-library/
+advanced/README.md	./examples/multi-brand/
+advanced/README.md	./mcp-servers/chrome-devtools/
+advanced/README.md	./mcp-servers/design-review/
+advanced/README.md	./slash-commands/creating-commands.md
+advanced/README.md	./slash-commands/README.md
+beginner/checklist.md	./examples/
+beginner/prompts/modern-button.md	../examples/
+beginner/prompts/modern-card.md	../examples/
+beginner/prompts/modern-form.md	../examples/
+beginner/prompts/modern-nav.md	../examples/
+beginner/README.md	./examples/
+beginner/README.md	../intermediate/component-libraries/shadcn-ui.md
+intermediate/README.md	./claude-md-templates/
+intermediate/README.md	./claude-md-templates/dashboard.md
+intermediate/README.md	./claude-md-templates/ecommerce.md
+intermediate/README.md	./claude-md-templates/README.md
+intermediate/README.md	./claude-md-templates/saas.md
+intermediate/README.md	./claude-md-templates/web-app.md
+intermediate/README.md	./component-libraries/aceternity.md
+intermediate/README.md	./component-libraries/comparison.md
+intermediate/README.md	./component-libraries/motion-primitives.md
+intermediate/README.md	./component-libraries/shadcn-ui.md
+intermediate/README.md	./design-systems/mobile-first.md
+intermediate/README.md	./design-systems/saas-platform.md
+intermediate/README.md	./examples/ecommerce-product/
+intermediate/README.md	./examples/landing-page/
+intermediate/README.md	./examples/saas-dashboard/
+intermediate/README.md	./workflows/browser-inspection.md
+intermediate/workflows/iteration-workflow.md	./browser-inspection.md
+QUICK_START.md	advanced/agents/
+QUICK_START.md	advanced/automation/
+QUICK_START.md	advanced/commands/
+TROUBLESHOOTING.md	./intermediate/examples/

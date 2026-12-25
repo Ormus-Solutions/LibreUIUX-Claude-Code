@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # The one check command for LibreUIUX-Claude-Code. CI runs it on every pull request and on every push to
 # main (.github/workflows/check.yml), and the kitchen's Desk runs it before opening a PR.
-# It validates the marketplace and every plugin with Claude Code and with Grok Build, then
+# It checks that the relative links in the tracked Markdown files resolve (scripts/check-links.py),
+# validates the marketplace and every plugin with Claude Code and with Grok Build, then
 # installs every plugin into a clean Claude Code config and a clean Grok Build home.
 # Needs claude, grok, jq, git and python3 on PATH. Your own config is never touched: both
 # installs go to a scratch folder that is removed on exit. Stops at the first failure.
@@ -14,6 +15,9 @@ done
 SCRATCH="$(mktemp -d)"
 trap 'rm -rf "$SCRATCH"' EXIT
 step() { printf '\n== %s\n' "$*"; }
+
+step "Docs: relative links resolve"
+python3 scripts/check-links.py
 
 step "Claude Code: the marketplace manifest validates"
 claude plugin validate .
