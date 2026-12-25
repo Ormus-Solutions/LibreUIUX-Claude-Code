@@ -11,7 +11,7 @@
 | Metric | Count |
 |--------|-------|
 | **Total Plugins** | 72 |
-| **With Skills** | 24 |
+| **With Skills** | 23 |
 | **With Agents** | 68 |
 | **With Commands** | 44 |
 | **With READMEs** | 2 (+5 key ones added) |
@@ -383,7 +383,7 @@ This section identifies overlapping plugins that could potentially be consolidat
 
 ## Full Plugin Matrix
 
-### Plugins with Skills (24)
+### Plugins with Skills (23)
 
 | Plugin | # Skills | Skill Names |
 |--------|:--------:|-------------|
@@ -406,6 +406,10 @@ This section identifies overlapping plugins that could potentially be consolidat
 | api-scaffolding | 1 | fastapi-templates |
 | security-scanning | 1 | sast-configuration |
 | machine-learning-ops | 1 | ml-pipeline-workflow |
+| agent-orchestration | 1 | ui-agent-patterns |
+| context-management | 1 | design-system-context |
+| mcp-integrations | 1 | browser-devtools-mcp |
+| vibe-coding | 1 | rapid-prototyping |
 
 ### Plugins with Commands Only (13)
 

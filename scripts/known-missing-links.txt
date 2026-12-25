@@ -8,10 +8,6 @@
 README.md	./intermediate/examples/ecommerce-product/
 README.md	./intermediate/examples/saas-dashboard/
 
-# Open issues 7, 8 and 12: the advanced guides the README links to.
-README.md	./advanced/mcp-servers/chrome-devtools/
-README.md	./advanced/slash-commands/
-
 # No issue tracks these yet.
 advanced/README.md	./automation/accessibility.md
 advanced/README.md	./automation/ci-cd.md
@@ -22,10 +18,8 @@ advanced/README.md	./automation/figma-integration.md
 advanced/README.md	./automation/visual-testing.md
 advanced/README.md	./examples/component-library/
 advanced/README.md	./examples/multi-brand/
-advanced/README.md	./mcp-servers/chrome-devtools/
 advanced/README.md	./mcp-servers/design-review/
 advanced/README.md	./slash-commands/creating-commands.md
-advanced/README.md	./slash-commands/README.md
 beginner/checklist.md	./examples/
 beginner/prompts/modern-button.md	../examples/
 beginner/prompts/modern-card.md	../examples/
