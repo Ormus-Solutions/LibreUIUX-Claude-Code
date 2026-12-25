@@ -6,7 +6,7 @@ A user adds LibreUIUX-Claude-Code as a plugin marketplace in Claude Code and ins
 
 - `claude-marketplace-add` registers the repo as the `libreuiux` marketplace.
 - `claude-install-one` installs one plugin as `<plugin>@libreuiux`.
-- `claude-install-all` installs every plugin in the pack (71 in total).
+- `claude-install-all` installs every plugin in the pack (72 in total).
 - `claude-list` shows each installed plugin as enabled.
 
 ## How to get to it (user POV)
@@ -23,7 +23,7 @@ Preconditions:
 
 - **Add the marketplace and install one plugin.** Run `.grok/skills/verify-libreuiux/bin/control-libreuiux install --claude --only design-mastery`. `evidence/claude-marketplace-add.log` and `evidence/claude-install-design-mastery.log` end in `exit 0`.
 - **Confirm it is enabled.** The same command prints `result.json`: `claude.enabled` is 1, `claude.missing` and `claude.load_errors` are empty. `evidence/claude-list.json` has `design-mastery@libreuiux` with `"enabled": true`.
-- **Install the whole pack.** Run `.grok/skills/verify-libreuiux/bin/control-libreuiux run`. `result.json` has `claude.wanted` equal to `claude.enabled` (71) and `ok: true`.
+- **Install the whole pack.** Run `.grok/skills/verify-libreuiux/bin/control-libreuiux run`. `result.json` has `claude.wanted` equal to `claude.enabled` (72) and `ok: true`.
 - **Proof.** Keep `evidence/claude-list.json` and `evidence/result.json` from the run.
 
 ## Gotchas

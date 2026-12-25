@@ -1,0 +1,22 @@
+{
+  "name": "ui-commands",
+  "version": "1.0.0",
+  "description": "Five UI slash commands (ui-modern, ui-critique, ui-responsive, ui-review, ui-synth) and the synthesis-master agent, packaged from the repository's root .claude folder so a plugin install delivers them.",
+  "author": {
+    "name": "Diego Bodart",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code",
+  "repository": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code",
+  "license": "MIT",
+  "keywords": [
+    "ui-ux",
+    "slash-commands",
+    "design-critique",
+    "responsive-design",
+    "ui-review",
+    "component-generation",
+    "orchestration",
+    "tailwind"
+  ]
+}

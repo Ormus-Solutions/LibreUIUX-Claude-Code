@@ -1,6 +1,6 @@
 # LibreUIUX Plugins Catalog
 
-> Comprehensive catalog of 71 plugins for Claude Code development workflows.
+> Comprehensive catalog of 72 plugins for Claude Code development workflows.
 
 **Last Updated**: 2025-12-27
 
@@ -10,10 +10,10 @@
 
 | Metric | Count |
 |--------|-------|
-| **Total Plugins** | 71 |
+| **Total Plugins** | 72 |
 | **With Skills** | 24 |
-| **With Agents** | 67 |
-| **With Commands** | 37 |
+| **With Agents** | 68 |
+| **With Commands** | 44 |
 | **With READMEs** | 2 (+5 key ones added) |
 
 ---
@@ -148,7 +148,7 @@
 | **seo-technical-optimization** | - | 1 | - | Meta tags, structure, schema |
 | **content-marketing** | - | 1 | - | Content strategy, marketing |
 
-### Design & UX (4 plugins)
+### Design & UX (5 plugins)
 
 | Plugin | Skills | Agents | Commands | Description |
 |--------|:------:|:------:|:--------:|-------------|
@@ -156,6 +156,7 @@
 | **archetypal-alchemy** | 3 | 1 | 1 | Jungian archetypes + Tarot for UI |
 | **accessibility-compliance** | - | 1 | 1 | WCAG, accessibility audits |
 | **libreuiux-hooks** | - | - | - | Optional hooks for UI projects: one line of stack context at session start, a confirmation prompt before editing secrets files, and accessibility and design-system hints after UI file edits. |
+| **ui-commands** | - | 1 | 5 | Five UI slash commands (ui-modern, ui-critique, ui-responsive, ui-review, ui-synth) and the synthesis-master agent |
 
 ### Domain-Specific (8 plugins)
 
@@ -467,14 +468,14 @@ frontend-mobile-security, full-stack-orchestration, git-pr-workflows, incident-r
 javascript-typescript, llm-application-dev, machine-learning-ops, mcp-integrations,
 multi-platform-apps, observability-monitoring, performance-testing-review,
 python-development, security-compliance, security-scanning, systems-programming,
-tdd-workflows, team-collaboration, unit-testing, vibe-coding
+tdd-workflows, team-collaboration, ui-commands, unit-testing, vibe-coding
 ```
 
 ### Plugins with AGENTS (Specialist Models)
 
 Agents provide specialized assistant personas:
 
-67 of the 71 plugins include at least one agent. The four without one are developer-essentials, mcp-integrations and vibe-coding (skills only) and libreuiux-hooks (hooks only).
+68 of the 72 plugins include at least one agent. The four without one are developer-essentials, mcp-integrations and vibe-coding (skills only) and libreuiux-hooks (hooks only).
 
 ---
 
@@ -512,4 +513,4 @@ Agents provide specialized assistant personas:
 
 ---
 
-*Catalog generated from analysis of 71 plugins in LibreUIUX-Claude-Code*
+*Catalog generated from analysis of 72 plugins in LibreUIUX-Claude-Code*
