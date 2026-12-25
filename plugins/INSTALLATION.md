@@ -2,293 +2,132 @@
 
 > How to install and manage Claude Code plugins from this collection.
 
+Claude Code installs plugins from a marketplace. This repository is one, named `libreuiux`. Each plugin is installed as `NAME@libreuiux`, where `NAME` is a folder under `plugins/`.
+
 ---
 
 ## Quick Start
 
 ### Install a Single Plugin
 
+From a terminal:
+
 ```bash
-# Navigate to your Claude settings directory
-cd ~/.claude
-
-# Create commands directory if it doesn't exist
-mkdir -p commands
-
-# Symlink a single plugin
-ln -s ~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins/python-development ~/.claude/commands/python-development
+claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+claude plugin install python-development@libreuiux
 ```
+
+Or inside a Claude Code session:
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install python-development@libreuiux
+```
+
+Restart Claude Code after installing.
 
 ### Verify Installation
 
 ```bash
-# Check symlink was created
-ls -la ~/.claude/commands/
+# The plugins you have installed
+claude plugin list
 
-# Test in Claude Code
-claude
-# Then type: @python-pro (should autocomplete if agent is found)
+# The agents and skills Claude Code found in one plugin (commands show up as skills)
+claude plugin details python-development@libreuiux
 ```
 
 ---
 
-## Installation Methods
+## Install from a Clone
 
-### Method 1: Individual Plugin Installation
-
-For targeted installations, symlink specific plugins:
+`setup.sh` registers your clone as the `libreuiux` marketplace and installs through the same `claude plugin` commands. It needs `claude` and `jq` on your PATH.
 
 ```bash
-# Single plugin
-ln -s /path/to/LibreUIUX-Claude-Code/plugins/PLUGIN_NAME ~/.claude/commands/PLUGIN_NAME
+git clone https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code.git
+cd LibreUIUX-Claude-Code
 
-# Example: Install python-development
-ln -s ~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins/python-development ~/.claude/commands/python-development
-```
+# List the plugins in this pack
+./setup.sh --list
 
-### Method 2: Bundle Installation
+# Install a set of plugins
+./setup.sh --only python-development,unit-testing
 
-Install a curated bundle of related plugins:
-
-```bash
-#!/bin/bash
-# install-bundle.sh
-
-PLUGINS_SOURCE=~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins
-CLAUDE_COMMANDS=~/.claude/commands
-
-# Web Developer Bundle
-WEB_BUNDLE=(
-    "javascript-typescript"
-    "python-development"
-    "backend-development"
-    "frontend-mobile-development"
-    "developer-essentials"
-    "git-pr-workflows"
-    "unit-testing"
-)
-
-for plugin in "${WEB_BUNDLE[@]}"; do
-    ln -sf "$PLUGINS_SOURCE/$plugin" "$CLAUDE_COMMANDS/$plugin"
-    echo "Installed: $plugin"
-done
-```
-
-### Method 3: Install All Plugins
-
-```bash
-#!/bin/bash
-# install-all-plugins.sh
-
-PLUGINS_SOURCE=~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins
-CLAUDE_COMMANDS=~/.claude/commands
-
-# Create commands directory
-mkdir -p "$CLAUDE_COMMANDS"
-
-# Link all plugins
-for plugin in "$PLUGINS_SOURCE"/*/; do
-    plugin_name=$(basename "$plugin")
-    # Skip non-plugin files
-    if [[ "$plugin_name" == "CATALOG.md" ]] || [[ "$plugin_name" == "INSTALLATION.md" ]]; then
-        continue
-    fi
-    ln -sf "$PLUGINS_SOURCE/$plugin_name" "$CLAUDE_COMMANDS/$plugin_name"
-    echo "Installed: $plugin_name"
-done
-
-echo "Done! Installed $(ls -d "$CLAUDE_COMMANDS"/*/ | wc -l) plugins"
+# Install every plugin
+./setup.sh
 ```
 
 ---
 
-## Bundle Installation Scripts
+## Bundles
+
+A bundle is a set of plugins for one kind of work. Each is one line, run from a clone.
 
 ### Web Developer Bundle
 
 ```bash
-#!/bin/bash
-# bundles/web-developer.sh
-
-PLUGINS_SOURCE=${PLUGINS_SOURCE:-~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins}
-CLAUDE_COMMANDS=~/.claude/commands
-
-mkdir -p "$CLAUDE_COMMANDS"
-
-PLUGINS=(
-    "javascript-typescript"
-    "python-development"
-    "backend-development"
-    "frontend-mobile-development"
-    "developer-essentials"
-    "git-pr-workflows"
-    "unit-testing"
-)
-
-echo "Installing Web Developer Bundle..."
-for plugin in "${PLUGINS[@]}"; do
-    if [[ -d "$PLUGINS_SOURCE/$plugin" ]]; then
-        ln -sf "$PLUGINS_SOURCE/$plugin" "$CLAUDE_COMMANDS/$plugin"
-        echo "  + $plugin"
-    else
-        echo "  ! $plugin not found"
-    fi
-done
-echo "Done!"
+./setup.sh --only javascript-typescript,python-development,backend-development,frontend-mobile-development,developer-essentials,git-pr-workflows,unit-testing
 ```
 
 ### DevOps Engineer Bundle
 
 ```bash
-#!/bin/bash
-# bundles/devops-engineer.sh
-
-PLUGINS_SOURCE=${PLUGINS_SOURCE:-~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins}
-CLAUDE_COMMANDS=~/.claude/commands
-
-mkdir -p "$CLAUDE_COMMANDS"
-
-PLUGINS=(
-    "cloud-infrastructure"
-    "kubernetes-operations"
-    "cicd-automation"
-    "observability-monitoring"
-    "incident-response"
-    "deployment-validation"
-    "security-scanning"
-)
-
-echo "Installing DevOps Engineer Bundle..."
-for plugin in "${PLUGINS[@]}"; do
-    if [[ -d "$PLUGINS_SOURCE/$plugin" ]]; then
-        ln -sf "$PLUGINS_SOURCE/$plugin" "$CLAUDE_COMMANDS/$plugin"
-        echo "  + $plugin"
-    else
-        echo "  ! $plugin not found"
-    fi
-done
-echo "Done!"
+./setup.sh --only cloud-infrastructure,kubernetes-operations,cicd-automation,observability-monitoring,incident-response,deployment-validation,security-scanning
 ```
 
 ### Security Specialist Bundle
 
 ```bash
-#!/bin/bash
-# bundles/security-specialist.sh
-
-PLUGINS_SOURCE=${PLUGINS_SOURCE:-~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins}
-CLAUDE_COMMANDS=~/.claude/commands
-
-mkdir -p "$CLAUDE_COMMANDS"
-
-PLUGINS=(
-    "security-compliance"
-    "security-scanning"
-    "backend-api-security"
-    "frontend-mobile-security"
-    "payment-processing"
-)
-
-echo "Installing Security Specialist Bundle..."
-for plugin in "${PLUGINS[@]}"; do
-    if [[ -d "$PLUGINS_SOURCE/$plugin" ]]; then
-        ln -sf "$PLUGINS_SOURCE/$plugin" "$CLAUDE_COMMANDS/$plugin"
-        echo "  + $plugin"
-    else
-        echo "  ! $plugin not found"
-    fi
-done
-echo "Done!"
+./setup.sh --only security-compliance,security-scanning,backend-api-security,frontend-mobile-security,payment-processing
 ```
 
 ### AI/ML Developer Bundle
 
 ```bash
-#!/bin/bash
-# bundles/ai-ml-developer.sh
-
-PLUGINS_SOURCE=${PLUGINS_SOURCE:-~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins}
-CLAUDE_COMMANDS=~/.claude/commands
-
-mkdir -p "$CLAUDE_COMMANDS"
-
-PLUGINS=(
-    "llm-application-dev"
-    "machine-learning-ops"
-    "python-development"
-    "data-engineering"
-    "vibe-coding"
-)
-
-echo "Installing AI/ML Developer Bundle..."
-for plugin in "${PLUGINS[@]}"; do
-    if [[ -d "$PLUGINS_SOURCE/$plugin" ]]; then
-        ln -sf "$PLUGINS_SOURCE/$plugin" "$CLAUDE_COMMANDS/$plugin"
-        echo "  + $plugin"
-    else
-        echo "  ! $plugin not found"
-    fi
-done
-echo "Done!"
+./setup.sh --only llm-application-dev,machine-learning-ops,python-development,data-engineering,vibe-coding
 ```
 
 ### UI/UX Designer Bundle
 
 ```bash
-#!/bin/bash
-# bundles/ui-ux-designer.sh
-
-PLUGINS_SOURCE=${PLUGINS_SOURCE:-~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins}
-CLAUDE_COMMANDS=~/.claude/commands
-
-mkdir -p "$CLAUDE_COMMANDS"
-
-PLUGINS=(
-    "design-mastery"
-    "archetypal-alchemy"
-    "accessibility-compliance"
-    "frontend-mobile-development"
-)
-
-echo "Installing UI/UX Designer Bundle..."
-for plugin in "${PLUGINS[@]}"; do
-    if [[ -d "$PLUGINS_SOURCE/$plugin" ]]; then
-        ln -sf "$PLUGINS_SOURCE/$plugin" "$CLAUDE_COMMANDS/$plugin"
-        echo "  + $plugin"
-    else
-        echo "  ! $plugin not found"
-    fi
-done
-echo "Done!"
+./setup.sh --only design-mastery,archetypal-alchemy,accessibility-compliance,frontend-mobile-development
 ```
+
+### Available Bundles Summary
+
+| Bundle | Plugins | Use Case |
+|--------|:-------:|----------|
+| Web Developer | 7 | Frontend/backend web dev |
+| DevOps Engineer | 7 | Infrastructure & deployment |
+| Security Specialist | 5 | Security audits & compliance |
+| AI/ML Developer | 5 | AI-powered applications |
+| UI/UX Designer | 4 | Design-focused development |
 
 ---
 
 ## Plugin Structure
 
-Each plugin follows this structure:
+Each plugin follows this structure. A plugin needs only the folders it uses.
 
 ```
-plugin-name/
-├── README.md           # Plugin documentation (optional)
-├── agents/             # Specialist agent definitions
-│   └── agent-name.md   # Agent persona and capabilities
-├── commands/           # Slash commands
-│   └── command-name.md # Command definition
-└── skills/             # Knowledge base
+plugins/<name>/
+├── .claude-plugin/plugin.json  # Name, version, description
+├── README.md                   # Plugin documentation
+├── agents/                     # Specialist agent definitions
+│   └── agent-name.md
+├── commands/                   # Slash commands
+│   └── command-name.md
+└── skills/                     # Knowledge base
     └── skill-name/
-        ├── SKILL.md    # Skill definition
-        ├── assets/     # Templates, examples
-        └── references/ # Reference documentation
+        └── SKILL.md
 ```
 
 ### Component Types
 
-| Component | Purpose | How Claude Uses It |
-|-----------|---------|-------------------|
-| **Agents** | Specialist personas | `@agent-name` invokes the agent |
-| **Commands** | Slash command workflows | `/command-name` runs the workflow |
-| **Skills** | Deep knowledge reference | Auto-loaded for context |
+| Component | Purpose | Where It Lives |
+|-----------|---------|----------------|
+| **Agents** | Specialist personas | `agents/<agent>.md` |
+| **Commands** | Slash command workflows | `commands/<command>.md` |
+| **Skills** | Deep knowledge reference | `skills/<skill>/SKILL.md` |
 
 ---
 
@@ -297,29 +136,28 @@ plugin-name/
 ### List Installed Plugins
 
 ```bash
-ls -la ~/.claude/commands/
+claude plugin list
+```
+
+### Update Plugins
+
+```bash
+claude plugin marketplace update libreuiux
+claude plugin update python-development@libreuiux
 ```
 
 ### Remove a Plugin
 
 ```bash
-rm ~/.claude/commands/plugin-name
+claude plugin uninstall python-development@libreuiux
 ```
 
-### Update All Plugins
+### Remove Everything
 
-Since plugins are symlinked, pulling the repo updates all plugins:
-
-```bash
-cd ~/projects/01-ACTIVE/LibreUIUX-Claude-Code
-git pull
-# All symlinked plugins now updated
-```
-
-### Check for Broken Symlinks
+From a clone, this removes the plugins of this pack and the marketplace:
 
 ```bash
-find ~/.claude/commands -type l -xtype l
+./setup.sh --uninstall
 ```
 
 ---
@@ -328,132 +166,29 @@ find ~/.claude/commands -type l -xtype l
 
 ### Plugin Not Found
 
-1. Check symlink exists:
-```bash
-ls -la ~/.claude/commands/plugin-name
-```
-
-2. Check symlink points to valid directory:
-```bash
-readlink -f ~/.claude/commands/plugin-name
-```
-
-3. Recreate symlink:
-```bash
-rm ~/.claude/commands/plugin-name
-ln -s /full/path/to/plugins/plugin-name ~/.claude/commands/plugin-name
-```
-
-### Agent Not Responding
-
-1. Verify agent file exists:
-```bash
-ls ~/.claude/commands/plugin-name/agents/
-```
-
-2. Check agent file has correct frontmatter:
-```yaml
----
-name: agent-name
-description: Agent description
-model: sonnet
----
-```
-
-### Command Not Working
-
-1. Verify command file exists:
-```bash
-ls ~/.claude/commands/plugin-name/commands/
-```
-
-2. Check command syntax in the .md file
-
----
-
-## Best Practices
-
-### 1. Start Small
-
-Install only what you need. Too many plugins can slow context loading:
+`setup.sh` stops with `'NAME' is not a plugin in this pack (see --list)` when a name is not a folder under `plugins/`. Check the name:
 
 ```bash
-# Good: Install focused bundle
-./bundles/web-developer.sh
-
-# Avoid: Installing everything at once
-./install-all-plugins.sh  # Only if you truly need everything
+./setup.sh --list
 ```
 
-### 2. Use Absolute Paths
+### Agent or Command Missing
 
-Always use absolute paths in symlinks:
+Check what Claude Code found in the plugin, then restart Claude Code:
 
 ```bash
-# Good
-ln -s ~/projects/01-ACTIVE/LibreUIUX-Claude-Code/plugins/python-development ~/.claude/commands/python-development
-
-# Avoid
-ln -s ../plugins/python-development ~/.claude/commands/python-development
+claude plugin details python-development@libreuiux
 ```
-
-### 3. Keep Plugins Updated
-
-```bash
-# Update plugins regularly
-cd ~/projects/01-ACTIVE/LibreUIUX-Claude-Code
-git pull
-```
-
-### 4. Test After Installation
-
-```bash
-# Start Claude Code and test
-claude
-
-# Test agent
-@python-pro help
-
-# Test command
-/debug-assist
-```
-
----
-
-## Directory Structure Reference
-
-```
-~/.claude/
-├── CLAUDE.md           # Your personal Claude instructions
-├── commands/           # Symlinked plugins go here
-│   ├── python-development -> ~/projects/.../plugins/python-development
-│   ├── javascript-typescript -> ~/projects/.../plugins/javascript-typescript
-│   └── ...
-└── docs/               # Personal documentation
-```
-
----
-
-## Available Bundles Summary
-
-| Bundle | Plugins | Skills | Use Case |
-|--------|:-------:|:------:|----------|
-| Web Developer | 7 | 22 | Frontend/backend web dev |
-| DevOps Engineer | 7 | 17 | Infrastructure & deployment |
-| Security Specialist | 5 | 5 | Security audits & compliance |
-| AI/ML Developer | 5 | 10 | AI-powered applications |
-| UI/UX Designer | 4 | 7 | Design-focused development |
-| Quality & Testing | 7 | 8 | Testing & code quality |
 
 ---
 
 ## Next Steps
 
 1. **Choose a bundle** based on your work focus
-2. **Run the installation script** for that bundle
-3. **Verify installation** with `ls ~/.claude/commands/`
-4. **Test in Claude Code** by invoking an agent or command
-5. **Check CATALOG.md** for detailed plugin information
+2. **Run its `./setup.sh --only ...` line** from a clone
+3. **Verify installation** with `claude plugin list`
+4. **Restart Claude Code** to load the plugins
+5. **Check [CATALOG.md](CATALOG.md)** for detailed plugin information
 
 ---
 
