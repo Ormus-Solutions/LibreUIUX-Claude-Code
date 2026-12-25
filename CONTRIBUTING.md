@@ -43,11 +43,11 @@ Post it in [Discussions, Show and tell](https://github.com/HermeticOrmus/LibreUI
 # Load one plugin from your working tree for a single session, without installing it
 claude --plugin-dir ./plugins/<name>
 
-# Validate the marketplace, then your plugin (CI treats warnings as errors with --strict)
+# Validate the marketplace, then your plugin (scripts/check.sh treats warnings as errors with --strict)
 claude plugin validate .
 claude plugin validate --strict ./plugins/<name>
 
-# Install from your checkout into a throwaway config, the way CI does; your own config is untouched
+# Install from your checkout into a throwaway config, the way scripts/check.sh does; your own config is untouched
 export CLAUDE_CONFIG_DIR=$(mktemp -d)
 claude plugin marketplace add ./
 claude plugin install <name>@libreuiux
@@ -55,7 +55,7 @@ claude plugin details <name>@libreuiux   # lists the agents and skills Claude Co
 unset CLAUDE_CONFIG_DIR
 ```
 
-CI ([`.github/workflows/check.yml`](.github/workflows/check.yml), running `bash scripts/check.sh`) runs the same checks on every pull request: it validates the marketplace, validates every plugin with `--strict`, and installs every plugin into a clean config. A first-time contributor's CI run waits until a maintainer approves it, so a pending check on your first pull request is expected.
+`bash scripts/check.sh` is the one check of this repo. Run it before you open a pull request: it checks that relative links in the Markdown files resolve, validates the marketplace, validates every plugin with `--strict`, and installs every plugin into a clean config.
 
 ---
 
