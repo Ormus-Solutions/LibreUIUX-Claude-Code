@@ -62,18 +62,6 @@ gh extension install github/gh-codeql
 codeql database create mydb --language=python
 ```
 
-## Reference Documentation
-
-- [Semgrep Rule Creation](references/semgrep-rules.md) - Pattern-based security rule development
-- [SonarQube Configuration](references/sonarqube-config.md) - Quality gates and profiles
-- [CodeQL Setup Guide](references/codeql-setup.md) - Query development and workflows
-
-## Templates & Assets
-
-- [semgrep-config.yml](assets/semgrep-config.yml) - Production-ready Semgrep configuration
-- [sonarqube-settings.xml](assets/sonarqube-settings.xml) - SonarQube quality profile template
-- [run-sast.sh](scripts/run-sast.sh) - Automated SAST execution script
-
 ## Integration Patterns
 
 ### CI/CD Pipeline Integration
@@ -126,14 +114,8 @@ codeql database create mydb --language=python
 
 ## Common Use Cases
 
-### New Project Setup
-```bash
-./scripts/run-sast.sh --setup --language python --tools semgrep,sonarqube
-```
-
 ### Custom Rule Development
 ```yaml
-# See references/semgrep-rules.md for detailed examples
 rules:
   - id: hardcoded-jwt-secret
     pattern: jwt.encode($DATA, "...", ...)
@@ -166,12 +148,6 @@ semgrep --config p/pci-dss --json -o pci-scan-results.json
 - Check network connectivity and proxy settings
 - Review SARIF output format compatibility
 - Validate CI/CD runner permissions
-
-## Related Skills
-
-- [OWASP Top 10 Checklist](../owasp-top10-checklist/SKILL.md)
-- [Container Security](../container-security/SKILL.md)
-- [Dependency Scanning](../dependency-scanning/SKILL.md)
 
 ## Tool Comparison
 

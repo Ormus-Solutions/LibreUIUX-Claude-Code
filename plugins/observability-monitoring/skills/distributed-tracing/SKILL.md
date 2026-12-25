@@ -88,8 +88,6 @@ services:
       - COLLECTOR_ZIPKIN_HOST_PORT=:9411
 ```
 
-**Reference:** See `references/jaeger-setup.md`
-
 ## Application Instrumentation
 
 ### OpenTelemetry (Recommended)
@@ -235,8 +233,6 @@ func getUsers(ctx context.Context) ([]User, error) {
 }
 ```
 
-**Reference:** See `references/instrumentation.md`
-
 ## Context Propagation
 
 ### HTTP Headers
@@ -324,8 +320,6 @@ spec:
         configMap:
           name: tempo-config
 ```
-
-**Reference:** See `assets/jaeger-config.yaml.template`
 
 ## Sampling Strategies
 
@@ -424,12 +418,6 @@ def process_request():
 - Reduce sampling rate
 - Use batch span processor
 - Check exporter configuration
-
-## Reference Files
-
-- `references/jaeger-setup.md` - Jaeger installation
-- `references/instrumentation.md` - Instrumentation patterns
-- `assets/jaeger-config.yaml.template` - Jaeger configuration
 
 ## Related Skills
 

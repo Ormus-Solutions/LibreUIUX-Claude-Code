@@ -104,8 +104,6 @@ dependencies:
     condition: redis.enabled
 ```
 
-**Reference:** See `assets/Chart.yaml.template` for complete example
-
 ### 3. Design values.yaml Structure
 
 **Organize values hierarchically:**
@@ -172,8 +170,6 @@ postgresql:
 redis:
   enabled: false
 ```
-
-**Reference:** See `assets/values.yaml.template` for complete structure
 
 ### 4. Create Template Files
 
@@ -533,8 +529,6 @@ kubectl get events --sort-by='.lastTimestamp'
 
 ## Reference Files
 
-- `assets/Chart.yaml.template` - Chart metadata template
-- `assets/values.yaml.template` - Values structure template
 - `scripts/validate-chart.sh` - Validation script
 - `references/chart-structure.md` - Detailed chart organization
 

@@ -162,8 +162,6 @@ resource "aws_instance" "example" {
 }
 ```
 
-**Reference:** See `references/tagging-standards.md`
-
 ## Cost Monitoring
 
 ### Budget Alerts
@@ -262,11 +260,6 @@ resource "aws_cloudwatch_metric_alarm" "cpu_high" {
 - **Azure:** Cost Management, Advisor
 - **GCP:** Cost Management, Recommender
 - **Multi-cloud:** CloudHealth, Cloudability, Kubecost
-
-## Reference Files
-
-- `references/tagging-standards.md` - Tagging conventions
-- `assets/cost-analysis-template.xlsx` - Cost analysis spreadsheet
 
 ## Related Skills
 

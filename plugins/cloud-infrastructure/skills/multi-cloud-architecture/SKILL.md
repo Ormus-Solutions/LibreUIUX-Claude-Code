@@ -49,8 +49,6 @@ Design cloud-agnostic architectures and make informed decisions about service se
 | Aurora | PostgreSQL/MySQL | Cloud Spanner | Distributed SQL |
 | ElastiCache | Cache for Redis | Memorystore | Caching |
 
-**Reference:** See `references/service-comparison.md` for complete comparison
-
 ## Multi-Cloud Patterns
 
 ### Pattern 1: Single Provider with DR
@@ -124,8 +122,6 @@ AWS / Azure / GCP
 7. Use cost allocation tags
 8. Monitor with cloud cost tools
 
-**Reference:** See `references/multi-cloud-patterns.md`
-
 ## Migration Strategy
 
 ### Phase 1: Assessment
@@ -164,11 +160,6 @@ AWS / Azure / GCP
 8. **Document cloud-specific configurations**
 9. **Test disaster recovery** procedures
 10. **Train teams** on multiple clouds
-
-## Reference Files
-
-- `references/service-comparison.md` - Complete service comparison
-- `references/multi-cloud-patterns.md` - Architecture patterns
 
 ## Related Skills
 
