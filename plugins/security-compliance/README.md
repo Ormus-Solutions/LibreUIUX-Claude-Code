@@ -2,6 +2,15 @@
 
 > Regulatory compliance auditing and implementation for GDPR, HIPAA, SOC2, PCI-DSS, and ISO 27001.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install security-compliance@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install security-compliance@libreuiux`.
+
 ## Overview
 
 This plugin focuses on regulatory compliance for software systems. It pairs a comprehensive security auditor agent with a compliance check command that performs automated audits against major frameworks. The command covers consent management, data erasure (right to be forgotten), PHI protection, PCI-DSS controls, audit logging with tamper-proof checksums, and continuous compliance monitoring with real-time dashboards.

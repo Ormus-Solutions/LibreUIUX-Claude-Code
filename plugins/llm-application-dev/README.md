@@ -11,6 +11,15 @@
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install llm-application-dev@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install llm-application-dev@libreuiux`.
+
 ## Quick Start
 
 ### Invoke the Agent

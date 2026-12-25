@@ -2,6 +2,15 @@
 
 > Agents and skill for database architecture, SQL expertise, and PostgreSQL-specific schema design best practices.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install database-design@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install database-design@libreuiux`.
+
 ## Overview
 
 The Database Design plugin provides focused expertise for designing database schemas and writing high-performance SQL. It pairs a database architect for technology selection and data modeling with a SQL specialist for query optimization, and includes a detailed PostgreSQL skill covering data types, indexing, constraints, and advanced features. Use this plugin when starting a new database from scratch, choosing between SQL and NoSQL technologies, designing schemas, or optimizing complex queries in cloud-native or hybrid OLTP/OLAP environments.

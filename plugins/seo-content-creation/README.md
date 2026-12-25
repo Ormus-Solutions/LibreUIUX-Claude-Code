@@ -2,6 +2,15 @@
 
 > Agents for planning, writing, and auditing SEO-optimized content with E-E-A-T best practices.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install seo-content-creation@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install seo-content-creation@libreuiux`.
+
 ## Overview
 
 This plugin provides a complete content creation pipeline for search engine optimization. It covers the full lifecycle from strategic content planning and topic cluster design, through writing comprehensive SEO-optimized articles, to auditing existing content for quality and optimization opportunities. Use this plugin when producing content intended to rank in search engines or when improving existing content's search visibility.
@@ -29,7 +38,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install seo-content-creation
+claude plugin install seo-content-creation@libreuiux
 ```
 
 Then use the agents by delegating SEO content tasks. For example, ask the content planner to build a topic cluster, have the writer produce articles from those outlines, and run the auditor against your drafts for optimization feedback.

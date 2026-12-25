@@ -2,6 +2,15 @@
 
 > Agents and command for optimizing database performance, cloud infrastructure architecture, and cloud cost management across AWS, Azure, and GCP.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install database-cloud-optimization@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install database-cloud-optimization@libreuiux`.
+
 ## Overview
 
 The Database Cloud Optimization plugin brings together database and cloud infrastructure expertise into a single toolkit. It covers the full optimization spectrum: query and indexing performance tuning, cloud-native database architecture, multi-cloud infrastructure design, and FinOps cost reduction. Use this plugin when facing database performance bottlenecks, planning cloud migrations, designing scalable data architectures, or needing to reduce cloud infrastructure costs without sacrificing reliability.

@@ -9,7 +9,8 @@
 ### Start the Server
 
 ```bash
-cd /home/hermeticormus/projects/01-ACTIVE/LibreUIUX-Claude-Code/demo
+# Run from the repo root
+cd demo
 python3 -m http.server 8080
 ```
 

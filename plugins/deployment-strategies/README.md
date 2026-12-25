@@ -2,6 +2,15 @@
 
 > Expert agents for modern CI/CD pipelines, GitOps workflows, and Infrastructure as Code with Terraform/OpenTofu.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install deployment-strategies@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install deployment-strategies@libreuiux`.
+
 ## Overview
 
 The deployment-strategies plugin provides two specialized agents covering the full deployment automation landscape. Use it when designing CI/CD pipelines, implementing GitOps workflows with ArgoCD or Flux, building secure container pipelines, planning progressive delivery with canary deployments, or managing infrastructure with Terraform/OpenTofu. These agents handle everything from zero-downtime deployments to enterprise-scale IaC module design.

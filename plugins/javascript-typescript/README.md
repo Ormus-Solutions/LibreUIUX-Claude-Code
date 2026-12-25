@@ -2,6 +2,15 @@
 
 > Core language agents, project scaffolding, and skill guides for modern JavaScript (ES6+) and TypeScript development.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install javascript-typescript@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install javascript-typescript@libreuiux`.
+
 ## Overview
 
 This plugin provides deep expertise in JavaScript and TypeScript as languages, independent of any specific framework. It covers modern ES6+ patterns, async programming, advanced TypeScript type systems, Node.js backend development, and comprehensive testing strategies. The skill files serve as reference guides that agents can consult for best practices. Use it when writing or refactoring JS/TS code, scaffolding new TypeScript projects, implementing testing infrastructure, or working with advanced type patterns.

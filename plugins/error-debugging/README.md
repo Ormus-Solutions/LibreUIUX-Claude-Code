@@ -2,6 +2,15 @@
 
 > Error analysis agents and commands for root cause diagnosis, error tracking, and multi-agent code review.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install error-debugging@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install error-debugging@libreuiux`.
+
 ## Overview
 
 The error-debugging plugin focuses on application-level error analysis and resolution. Use it when you need to diagnose specific errors with stack traces and log correlation, implement comprehensive error tracking and observability (Sentry, DataDog, OpenTelemetry), set up structured logging with correlation IDs, or orchestrate multi-perspective code reviews. It combines focused debugging agents with deep-dive error analysis commands and a unique multi-agent review system.

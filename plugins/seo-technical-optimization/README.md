@@ -2,6 +2,15 @@
 
 > Agents for keyword strategy, meta tag optimization, featured snippet targeting, and content structure architecture.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install seo-technical-optimization@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install seo-technical-optimization@libreuiux`.
+
 ## Overview
 
 This plugin focuses on the technical side of search engine optimization -- the mechanics that make content discoverable and well-presented in search results. It provides specialized agents for keyword density analysis, metadata crafting, featured snippet formatting, and header hierarchy optimization with schema markup. Use this plugin when you need to optimize how content is structured, tagged, and formatted for search engines.
@@ -31,7 +40,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install seo-technical-optimization
+claude plugin install seo-technical-optimization@libreuiux
 ```
 
 Use the agents proactively when creating or optimizing web content. For example, run the keyword strategist on a draft to check density, then use the meta optimizer to generate title tags and descriptions, the snippet hunter to format FAQ sections, and the structure architect to validate your heading hierarchy and generate schema markup.

@@ -11,6 +11,15 @@
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install cloud-infrastructure@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install cloud-infrastructure@libreuiux`.
+
 ## Quick Start
 
 ### Invoke Agents

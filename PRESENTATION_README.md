@@ -228,7 +228,7 @@ I've prepared 5 comprehensive documents to help you nail Friday's presentation:
 
 ## 📞 Support Documents Location
 
-All files in: `/home/hermeticormus/projects/01-ACTIVE/LibreUIUX-Claude-Code/`
+All files in the repo root
 
 ```
 PRESENTATION_README.md           ← You are here

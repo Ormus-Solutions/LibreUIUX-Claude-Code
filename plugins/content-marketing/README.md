@@ -2,6 +2,15 @@
 
 > Agents for AI-powered content creation, SEO optimization, omnichannel distribution, and deep web research.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install content-marketing@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install content-marketing@libreuiux`.
+
 ## Overview
 
 The Content Marketing plugin provides specialized agents for developing and executing data-driven content marketing strategies. It pairs a content marketing strategist with a search specialist to cover the full content lifecycle: research, creation, optimization, distribution, and performance analysis. Use this plugin when building content strategies, creating SEO-optimized content, running competitive analysis, or establishing thought leadership across digital channels.

@@ -2,6 +2,15 @@
 
 > Smart contract development, DeFi protocols, NFT platforms, and Web3 application architecture across multiple blockchain ecosystems.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install blockchain-web3@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install blockchain-web3@libreuiux`.
+
 ## Overview
 
 This plugin provides end-to-end blockchain development capabilities from smart contract coding to Web3 frontend integration. It covers Ethereum and EVM-compatible chains, Solana, Cosmos, Polkadot, and enterprise blockchains, with deep expertise in DeFi protocol mechanics, NFT standards, security auditing, and tokenomics design. Use it when building decentralized applications, implementing DeFi protocols, creating NFT platforms, designing DAO governance, or integrating blockchain functionality into enterprise systems.
@@ -35,7 +44,7 @@ The blockchain-developer agent works across multiple blockchain ecosystems:
 ## Usage
 
 ```bash
-claude plugin install blockchain-web3
+claude plugin install blockchain-web3@libreuiux
 ```
 
 Example workflows:

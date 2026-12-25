@@ -2,6 +2,15 @@
 
 > Agents and commands for production incident management, DevOps troubleshooting, intelligent issue resolution, and SRE best practices.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install incident-response@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install incident-response@libreuiux`.
+
 ## Overview
 
 This plugin provides rapid-response capabilities for production incidents and systematic debugging workflows. It combines a DevOps troubleshooter for hands-on system debugging with an SRE incident responder for structured incident command, communication, and blameless post-mortems. The command workflows orchestrate multiple specialized agents through detection, investigation, resolution, and prevention phases. Use it during active outages, when debugging complex production issues, or when establishing incident response processes.

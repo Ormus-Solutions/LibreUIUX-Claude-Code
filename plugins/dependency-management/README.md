@@ -2,6 +2,15 @@
 
 > Legacy modernization agent and comprehensive dependency audit command for security, licensing, and supply chain analysis.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install dependency-management@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install dependency-management@libreuiux`.
+
 ## Overview
 
 The dependency-management plugin helps you maintain healthy, secure, and up-to-date project dependencies. Use it when you need to audit dependencies for vulnerabilities, check license compliance, detect supply chain risks like typosquatting, or plan safe modernization of legacy codebases. It combines a legacy-modernizer agent for gradual migration strategies with a thorough deps-audit command that scans across multiple package ecosystems.
