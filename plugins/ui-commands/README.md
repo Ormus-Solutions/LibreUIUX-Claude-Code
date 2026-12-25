@@ -20,8 +20,8 @@ A plugin command carries the plugin's name, so each one runs as `/ui-commands:<c
 | Command | Input | What it does |
 |---------|-------|--------------|
 | `/ui-commands:ui-modern` | `[component-type] [variant]` | Generates a component (button, card, form, nav) in React and Tailwind with its states, responsive sizes and accessibility. Uses the project's design system when it finds one. |
-| `/ui-commands:ui-critique` | a component file or page, or the one in view | Critiques it across design system compliance, hierarchy, spacing, color, typography, responsiveness, states and accessibility, and returns prioritized fixes. |
-| `/ui-commands:ui-responsive` | a component file or page, or the one in view | Checks layout, typography, spacing, images and touch targets at each breakpoint and returns the fixes. |
+| `/ui-commands:ui-critique` | none: run it while viewing a component file | Critiques it across design system compliance, hierarchy, spacing, color, typography, responsiveness, states and accessibility, and returns prioritized fixes. |
+| `/ui-commands:ui-responsive` | none: run it while viewing a component or page | Checks layout, typography, spacing, images and touch targets at each breakpoint and returns the fixes. |
 | `/ui-commands:ui-review` | `[path] [--focus <dimension>] [--quick]` | Reviews an existing UI codebase across seven dimensions and returns a scored report with a roadmap. |
 | `/ui-commands:ui-synth` | `[Archetype]+[Card] [component] for [project type]` | Builds a component, page or feature in one pass: archetype and card pairing, design principles, accessibility, security, performance, tests and documentation. |
 
@@ -45,7 +45,7 @@ Or in plain words, which routes to the agent: "Build a Hero+Sun pricing page for
 
 The copies here differ from `.claude/commands/` and `.claude/agents/` in three ways:
 
-- Each command has a `name`, a routing `description` and an `argument-hint` in its frontmatter (`ui-review` had no frontmatter).
+- Each command has a `name` and a routing `description` in its frontmatter (`ui-review` had no frontmatter). The three that take input (`ui-modern`, `ui-review`, `ui-synth`) also have an `argument-hint`.
 - `synthesis-master` has a `description` that starts "Use this agent when ..." and `model: inherit` in place of `model: sonnet`.
 - Names of plugins and agents that do not exist in this repository are replaced with the ones that do (for example `test-engineer` is now `test-automator`, `typescript` is now `javascript-typescript`), and the `design-systems` plugin line is gone because no such plugin exists.
 

@@ -1,7 +1,6 @@
 ---
 name: ui-critique
 description: Critique a UI component or page across design system compliance, hierarchy, spacing, color, typography, states, accessibility and responsiveness, and return prioritized fixes with code
-argument-hint: "[component file or page, defaults to the one in view]"
 ---
 
 # UI Design Critique

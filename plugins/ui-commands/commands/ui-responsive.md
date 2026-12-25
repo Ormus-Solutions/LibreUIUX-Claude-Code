@@ -1,7 +1,6 @@
 ---
 name: ui-responsive
 description: Check a component or page at every breakpoint for layout, typography, spacing, image and touch-target problems, and return the responsive fixes
-argument-hint: "[component file or page, defaults to the one in view]"
 ---
 
 # Responsive Design Checker
