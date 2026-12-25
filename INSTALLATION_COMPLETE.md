@@ -287,7 +287,7 @@ Every `/ui-synth` output includes:
 
 ### Project Repository
 ```
-~/projects/01-ACTIVE/LibreUIUX-Claude-Code/
+LibreUIUX-Claude-Code/
 ├── plugins/
 │   ├── archetypal-alchemy/
 │   ├── design-mastery/

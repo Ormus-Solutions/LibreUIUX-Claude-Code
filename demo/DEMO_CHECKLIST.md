@@ -11,7 +11,7 @@
 
 - [ ] **Start Demo Server**
   ```bash
-  cd ~/projects/01-ACTIVE/LibreUIUX-Claude-Code/demo
+  cd demo
   python3 -m http.server 8080
   ```
 
