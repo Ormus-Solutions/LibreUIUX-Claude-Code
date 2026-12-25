@@ -458,11 +458,6 @@ class OrderRepository:
         order._events.clear()
 ```
 
-## Resources
-
-- **assets/clean-architecture-template/**: Complete project structure
-- **assets/ddd-examples/**: Domain modeling examples
-
 ## Best Practices
 
 1. **Dependency Rule**: Dependencies always point inward

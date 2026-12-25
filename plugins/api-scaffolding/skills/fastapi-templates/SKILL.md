@@ -536,10 +536,6 @@ async def test_create_user(client):
     assert "id" in data
 ```
 
-## Resources
-
-- **assets/project-template/**: Complete FastAPI project
-
 ## Best Practices
 
 1. **Async All The Way**: Use async for database, external APIs

@@ -114,11 +114,6 @@ codeql database create mydb --language=python
 
 ## Common Use Cases
 
-### New Project Setup
-```bash
-./scripts/run-sast.sh --setup --language python --tools semgrep,sonarqube
-```
-
 ### Custom Rule Development
 ```yaml
 rules:

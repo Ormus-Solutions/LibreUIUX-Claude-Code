@@ -54,21 +54,6 @@ This skill provides comprehensive guidance for building production ML pipelines 
    - Blue-green deployment strategies
    - Rollback mechanisms
 
-### Reference Documentation
-
-See the `references/` directory for detailed guides:
-- **data-preparation.md** - Data cleaning, validation, and feature engineering
-- **model-training.md** - Training workflows and best practices
-- **model-validation.md** - Validation strategies and metrics
-- **model-deployment.md** - Deployment patterns and serving architectures
-
-### Assets and Templates
-
-The `assets/` directory contains:
-- **pipeline-dag.yaml.template** - DAG template for workflow orchestration
-- **training-config.yaml** - Training configuration template
-- **validation-checklist.md** - Pre-deployment validation checklist
-
 ## Usage Patterns
 
 ### Basic Pipeline Setup
