@@ -624,7 +624,7 @@ If this helps you build better UIs with Claude Code, give us a star! It helps ot
 
 ## Acknowledgments
 
-66 of the 72 plugins here derive from **[wshobson/agents](https://github.com/wshobson/agents)** by **[Seth Hobson](https://github.com/wshobson)**, the Claude Code plugin marketplace this repository was forked from, released under the MIT License. The engineering plugins (backend, testing, DevOps, security, languages, and more), their agents, commands, and skills are his work and that of the wshobson/agents contributors, including Ryan Snodgrass. LibreUIUX adds the UI/UX layer on top: design-mastery, archetypal-alchemy, mcp-integrations, vibe-coding, libreuiux-hooks, the learning paths, and the templates. [NOTICE.md](./NOTICE.md) has the full list and the upstream license.
+66 of the 72 plugins here derive from **[wshobson/agents](https://github.com/wshobson/agents)** by **[Seth Hobson](https://github.com/wshobson)**, the Claude Code plugin marketplace this repository was forked from, released under the MIT License. The engineering plugins (backend, testing, DevOps, security, languages, and more), their agents, commands, and skills are his work and that of the wshobson/agents contributors, including Ryan Snodgrass. LibreUIUX adds the UI/UX layer on top: design-mastery, archetypal-alchemy, mcp-integrations, vibe-coding, libreuiux-hooks, ui-commands, the learning paths, and the templates. [NOTICE.md](./NOTICE.md) has the full list and the upstream license.
 
 ---
 
