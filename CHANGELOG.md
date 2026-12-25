@@ -4,6 +4,23 @@ All notable changes to LibreUIUX for Claude Code will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- `scripts/check.sh` starts with a new step, "Docs: relative links resolve". `scripts/check-links.py` reads the relative links of every tracked Markdown file and fails on one that points at a path that does not exist. The 54 links that were already broken stay in `scripts/known-missing-links.txt` (45 entries) until their targets are written. The "Test your change locally" block of CONTRIBUTING.md names `scripts/check.sh` where it named CI.
+
+### Changed
+
+- Every plugin README has an `## Install` section with the two marketplace lines for that plugin. 70 READMEs gained it (`libreuiux-hooks` had it), and the 19 READMEs that gave a bare `claude plugin install NAME` now give `claude plugin install NAME@libreuiux`. In a clean config the bare line installed a plugin of the same name from another marketplace, measured for `vibe-coding`.
+- `plugins/INSTALLATION.md` teaches the marketplace install and `./setup.sh` in place of symlinks into `~/.claude/commands` (460 lines to 195). `plugins/CATALOG.md` counts 71 plugins (it said 70), lists `libreuiux-hooks`, says 67 plugins have agents (it said 68), and gives `llm-application-dev` and `design-mastery` their 5 skills.
+
+### Fixed
+
+- 43 skills in 13 plugins no longer name files under `references/`, `assets/` or `scripts/` that the skill does not ship: 226 missing files were named, and 424 lines are removed from the `SKILL.md` files. The 62 bundled files that do exist are untouched.
+- Four plugin READMEs name only what the plugin ships. `cicd-automation` and `llm-application-dev` used an agent and a command that do not exist (7 lines each) and now use the shipped ones; `python-development` states its 3 agents; `archetypal-alchemy` lists two related plugins that exist in place of two that do not.
+- Four docs (`demo/README.md`, `demo/DEMO_CHECKLIST.md`, `PRESENTATION_README.md`, `INSTALLATION_COMPLETE.md`) gave a path on the author's machine. They now give paths relative to the repo root.
+
 ## [2.1.0] - 2026-09-30
 
 ### Added
