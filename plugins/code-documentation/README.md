@@ -2,6 +2,15 @@
 
 > Agents and commands for generating technical documentation, code explanations, and educational tutorials from existing codebases.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install code-documentation@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install code-documentation@libreuiux`.
+
 ## Overview
 
 The Code Documentation plugin transforms complex code into clear, accessible documentation for developers at all levels. It covers the full documentation spectrum: comprehensive architecture manuals, automated API docs, step-by-step tutorials, and interactive code explanations with visual diagrams. Use this plugin when onboarding new team members, creating reference documentation, or explaining unfamiliar codebases.

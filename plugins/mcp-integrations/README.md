@@ -2,6 +2,15 @@
 
 > Browser DevTools and visual debugging capabilities via Model Context Protocol for screenshot-to-code workflows.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install mcp-integrations@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install mcp-integrations@libreuiux`.
+
 ## Overview
 
 This plugin extends Claude Code with browser-based development tools through the Model Context Protocol (MCP). It enables visual debugging, live DOM inspection, screenshot-to-code conversion, design token extraction, and accessibility auditing -- all driven by natural language interaction with running web applications.

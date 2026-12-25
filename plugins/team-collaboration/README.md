@@ -2,6 +2,15 @@
 
 > Agent and commands for developer experience optimization, GitHub issue resolution, and async standup note generation.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install team-collaboration@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install team-collaboration@libreuiux`.
+
 ## Overview
 
 This plugin supports collaborative development workflows. It includes a developer experience optimizer for reducing friction in tooling and onboarding, a comprehensive GitHub issue resolution command that handles investigation through PR creation, and an async standup notes generator that synthesizes work updates from Git history, Jira, Obsidian, and calendar sources. Use this plugin to improve team coordination, streamline issue workflows, and maintain visibility across distributed teams.
@@ -27,7 +36,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install team-collaboration
+claude plugin install team-collaboration@libreuiux
 ```
 
 Resolve a GitHub issue end-to-end:

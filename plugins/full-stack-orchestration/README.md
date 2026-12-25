@@ -2,6 +2,15 @@
 
 > Multi-agent workflows for delivering complete features across backend, frontend, infrastructure, testing, security, and performance layers.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install full-stack-orchestration@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install full-stack-orchestration@libreuiux`.
+
 ## Overview
 
 This plugin orchestrates specialized agents through structured phases to deliver production-ready full-stack features. Rather than focusing on a single layer, it coordinates database design, backend implementation, frontend development, testing, security auditing, CI/CD setup, observability, and performance optimization into a cohesive workflow. Use it when building end-to-end features that span multiple system layers and require cross-cutting concerns like security, monitoring, and deployment.

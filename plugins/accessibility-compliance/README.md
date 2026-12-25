@@ -2,6 +2,15 @@
 
 > WCAG-compliant accessibility auditing, visual validation, and inclusive design verification for digital products.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install accessibility-compliance@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install accessibility-compliance@libreuiux`.
+
 ## Overview
 
 This plugin provides tools for ensuring digital products meet accessibility standards and deliver inclusive experiences for all users. It combines automated testing with axe-core, manual verification checklists, and rigorous visual validation to catch accessibility barriers across keyboard navigation, screen reader compatibility, color contrast, and responsive design. Use it when building or auditing any user-facing interface.
@@ -36,7 +45,7 @@ The ui-visual-validator agent complements automated testing with manual visual v
 Install the plugin into your Claude Code project:
 
 ```bash
-claude plugin install accessibility-compliance
+claude plugin install accessibility-compliance@libreuiux
 ```
 
 Then invoke the agent or command:

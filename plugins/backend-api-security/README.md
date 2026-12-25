@@ -2,6 +2,15 @@
 
 > Secure backend architecture and hands-on security coding for API hardening, authentication, and vulnerability prevention.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install backend-api-security@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install backend-api-security@libreuiux`.
+
 ## Overview
 
 This plugin pairs a backend system architect with a security-focused coding specialist to cover both the architectural and implementation sides of backend security. The architect handles service design with built-in resilience, authentication, and observability, while the security coder focuses on writing defensive code that prevents OWASP Top 10 vulnerabilities, implements proper input validation, and configures security headers. Use it when designing secure backend systems, implementing authentication flows, hardening APIs against attack vectors, or conducting security code reviews.
@@ -28,7 +37,7 @@ The two agents together cover the following security domains:
 ## Usage
 
 ```bash
-claude plugin install backend-api-security
+claude plugin install backend-api-security@libreuiux
 ```
 
 Example workflows:

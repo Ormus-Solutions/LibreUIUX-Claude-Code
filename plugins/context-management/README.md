@@ -2,6 +2,15 @@
 
 > Agent, commands, and skill for intelligent context preservation, restoration, and design system management across AI workflows.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install context-management@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install context-management@libreuiux`.
+
 ## Overview
 
 The Context Management plugin addresses one of the core challenges of working with AI assistants: maintaining continuity across sessions and complex multi-agent workflows. It provides tools for saving and restoring project context with semantic awareness, managing token budgets intelligently, and handling design system context for UI development. Use this plugin when working on long-running projects, coordinating multi-agent workflows, or needing to preserve architectural decisions and project knowledge between sessions.

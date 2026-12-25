@@ -2,6 +2,15 @@
 
 > Cross-platform application development with coordinated backend, frontend, mobile, and design agents.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install multi-platform-apps@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install multi-platform-apps@libreuiux`.
+
 ## Overview
 
 This plugin provides a team of six specialized agents covering the full stack of cross-platform application development: backend architecture (APIs, microservices), frontend (React 19, Next.js 15), mobile (Flutter, SwiftUI, React Native, Kotlin Compose), and UI/UX design systems. A multi-agent command orchestrates parallel platform implementation from a shared API-first architecture.

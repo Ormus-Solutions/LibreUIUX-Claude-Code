@@ -2,6 +2,15 @@
 
 > E-E-A-T authority building, keyword cannibalization detection, and content freshness optimization for search performance.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install seo-analysis-monitoring@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install seo-analysis-monitoring@libreuiux`.
+
 ## Overview
 
 This plugin provides three specialized SEO agents that address distinct aspects of search engine optimization: building authority and trust signals (E-E-A-T), detecting and resolving keyword cannibalization between competing pages, and identifying outdated content that needs refreshing. Together they maintain and improve organic search performance through systematic content analysis and optimization.

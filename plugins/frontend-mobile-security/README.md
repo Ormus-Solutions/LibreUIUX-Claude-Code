@@ -2,6 +2,15 @@
 
 > Hands-on security coding for client-side web applications and mobile apps, covering XSS prevention, WebView hardening, and platform-specific security patterns.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install frontend-mobile-security@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install frontend-mobile-security@libreuiux`.
+
 ## Overview
 
 This plugin focuses on writing secure frontend and mobile code rather than high-level auditing. It provides agents that implement XSS prevention, Content Security Policy configuration, secure DOM manipulation, WebView security, certificate pinning, biometric authentication, and platform-specific hardening. Use it when building security-sensitive UI features, reviewing client-side code for vulnerabilities, or hardening mobile applications against OWASP MASVS threats.

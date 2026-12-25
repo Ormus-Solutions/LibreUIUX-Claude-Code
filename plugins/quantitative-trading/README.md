@@ -2,6 +2,15 @@
 
 > Financial modeling, algorithmic trading strategy development, and portfolio risk management.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install quantitative-trading@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install quantitative-trading@libreuiux`.
+
 ## Overview
 
 This plugin provides two complementary agents for quantitative finance: a quant analyst focused on strategy development and backtesting, and a risk manager specializing in portfolio protection and position sizing. Together they cover the full trading workflow from market data analysis through risk-adjusted execution with Monte Carlo simulation and R-multiple tracking.

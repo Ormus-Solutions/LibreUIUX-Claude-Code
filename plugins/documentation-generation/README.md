@@ -2,6 +2,15 @@
 
 > Five specialized agents and an automated doc-generation command for creating comprehensive technical documentation.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install documentation-generation@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install documentation-generation@libreuiux`.
+
 ## Overview
 
 The documentation-generation plugin is the most agent-rich documentation toolkit in the collection. Use it when you need to create API documentation with OpenAPI specs, generate long-form technical manuals from codebases, build visual diagrams, create exhaustive reference materials, develop step-by-step tutorials, or automate documentation pipelines in CI/CD. The five agents cover distinct documentation specialties, from interactive API portals to pedagogical tutorial design.

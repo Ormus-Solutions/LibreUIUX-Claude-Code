@@ -2,6 +2,15 @@
 
 > Agents for AI-powered customer support experiences and automated sales outreach workflows.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install customer-sales-automation@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install customer-sales-automation@libreuiux`.
+
 ## Overview
 
 The Customer Sales Automation plugin bridges the gap between customer experience and revenue generation. It pairs an AI-driven customer support specialist with a sales automation agent to cover both sides of the customer relationship: resolving issues with empathy and automation, and nurturing leads through personalized outreach. Use this plugin when building support chatbots, designing ticket workflows, creating sales email sequences, drafting proposals, or optimizing the overall customer journey.

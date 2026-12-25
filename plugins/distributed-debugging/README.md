@@ -2,6 +2,15 @@
 
 > DevOps troubleshooting, error detection, and debug trace configuration for distributed systems and Kubernetes environments.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install distributed-debugging@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install distributed-debugging@libreuiux`.
+
 ## Overview
 
 The distributed-debugging plugin provides agents and a command tailored to debugging issues in distributed systems, microservices, and cloud-native infrastructure. Use it when troubleshooting production incidents across multiple services, analyzing distributed traces, debugging Kubernetes pods, investigating network and DNS issues, or setting up comprehensive debugging and tracing environments. The agents specialize in the operational side of debugging where issues span service boundaries.

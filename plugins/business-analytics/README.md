@@ -2,6 +2,15 @@
 
 > Data-driven business analysis with AI-powered analytics, KPI frameworks, predictive modeling, and strategic recommendations.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install business-analytics@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install business-analytics@libreuiux`.
+
 ## Overview
 
 This plugin provides a business analyst agent for transforming complex business data into actionable insights and executive-ready presentations. It covers the full analytics spectrum from dashboard creation (Tableau, Power BI, Looker) and statistical analysis to AI-powered predictive modeling, customer segmentation, and financial forecasting. Use it when defining KPIs, building revenue dashboards, analyzing customer churn, conducting A/B tests, sizing markets, or creating data governance frameworks.
@@ -15,7 +24,7 @@ This plugin provides a business analyst agent for transforming complex business 
 ## Usage
 
 ```bash
-claude plugin install business-analytics
+claude plugin install business-analytics@libreuiux
 ```
 
 Example workflows:

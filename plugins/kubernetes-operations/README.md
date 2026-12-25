@@ -2,6 +2,15 @@
 
 > Production-grade Kubernetes architecture, deployment patterns, and security policies for cloud-native workloads.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install kubernetes-operations@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install kubernetes-operations@libreuiux`.
+
 ## Overview
 
 This plugin provides comprehensive Kubernetes tooling covering cluster architecture design, GitOps-driven deployments, Helm chart scaffolding, manifest generation, and security policy enforcement. It combines an expert architect agent with four specialized skills that cover the full lifecycle of Kubernetes workloads -- from initial manifest creation through production-hardened security policies.

@@ -2,6 +2,15 @@
 
 > Agents and commands for designing scalable data pipelines, backend APIs, and data-driven feature development.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install data-engineering@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install data-engineering@libreuiux`.
+
 ## Overview
 
 The data-engineering plugin provides specialized agents for building robust backend architectures and modern data platforms. Use it when designing REST/GraphQL/gRPC APIs, building ETL/ELT pipelines, implementing real-time streaming architectures, or developing features guided by data insights and A/B testing. The agents cover the full spectrum from backend service design to data warehouse implementation.
