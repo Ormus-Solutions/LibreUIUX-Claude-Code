@@ -305,8 +305,8 @@ Found a powerful new combination? Discovered a refinement to an archetype mappin
 
 ### Related Plugins
 - **design-mastery** - Timeless design principles and masters
-- **modern-uiux** - Contemporary component patterns
-- **accessibility-first** - Ensure archetypal designs remain inclusive
+- **frontend-mobile-development** - Frontend UI and mobile implementation
+- **accessibility-compliance** - Ensure archetypal designs remain inclusive
 
 ---
 
