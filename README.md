@@ -5,81 +5,40 @@
 <h1 align="center">LibreUIUX Claude Code</h1>
 
 <p align="center">
-  <em>Complete UI/UX system for Claude Code -- 72 plugins, 153 agents, 81 commands, 74 skills, 3 hooks</em>
+  A plugin marketplace for Claude Code and Grok Build, focused on UI/UX: 72 plugins, 153 agents, 81 commands, 74 skills, 3 hooks.
 </p>
 
 <p align="center">
   <a href="https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/HermeticOrmus/LibreUIUX-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
   <a href="https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/HermeticOrmus/LibreUIUX-Claude-Code?style=flat-square&color=aa8142" alt="License" /></a>
   <a href="https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/commits"><img src="https://img.shields.io/github/last-commit/HermeticOrmus/LibreUIUX-Claude-Code?style=flat-square&color=aa8142" alt="Last Commit" /></a>
-  <img src="https://img.shields.io/badge/TypeScript-aa8142?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Claude Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
----
-> **Skills, Agents, Commands, and Workflows for Modern UI/UX Development with Claude Code**
+## Install
 
-Stop getting the same outdated, Bootstrap-era designs. This repository provides a comprehensive, layered approach to dramatically improve the UI/UX components Claude Code generates for your projects.
-
----
-
-## The New Programming Paradigm
-
-In December 2025, Andrej Karpathy observed that programming is being "dramatically refactored":
-
-> *"I've never felt this much behind as a programmer. The profession is being dramatically refactored."*
->
-> *"New vocabulary: agents, subagents, their prompts, contexts, memory, modes, permissions, tools, plugins, skills, hooks, MCP, LSP, slash commands, workflows, IDE integrations..."*
-
-He described Claude Code as *"the first convincing demonstration of what an LLM Agent looks like"* - a "little spirit/ghost that lives on your computer."
-
-**LibreUIUX provides the skills, agents, commands, and workflows for this new paradigm - focused on UI/UX development.**
-
-### Where LibreUIUX Fits
-
-| New Stack Component | LibreUIUX Provides |
-|---------------------|-------------------|
-| **Skills** | 74 specialized skills (accessibility, animation, design systems, etc.) |
-| **Agents** | 153 agent definitions across the plugins (94 distinct agents; shared ones such as `code-reviewer` ship in several plugins) |
-| **Commands** | 81 slash commands across the plugins (70 distinct) |
-| **Plugins** | 72 installable plugins (frontend, accessibility, design mastery, etc.) |
-| **Hooks** | 3 optional hooks in `libreuiux-hooks` (stack context, secrets-file confirmation, accessibility hints) |
-| **Workflows** | Beginner to advanced learning paths |
-
-This isn't just a prompt library. It's infrastructure for the new way we build software with AI.
-
----
-
-## What's Included
+In Claude Code:
 
 ```
-LibreUIUX-Claude-Code/
-├── 72 Plugins         # Installable from the libreuiux marketplace
-├── 153 Agents         # Task-specialized AI personas (94 distinct)
-├── 81 Commands        # Slash commands for Claude Code (70 distinct)
-├── 74 Skills          # Reusable capability modules
-├── 3 Hooks            # Optional, in the libreuiux-hooks plugin
-├── 3 Skill Levels     # Beginner → Intermediate → Advanced
-└── Templates          # Ready-to-use configurations
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install design-mastery@libreuiux
 ```
 
-### Plugin Categories
+From a terminal:
 
-| Category | Plugins | Description |
-|----------|---------|-------------|
-| **Frontend & UI** | design-mastery, frontend-mobile-development, accessibility-compliance | Core UI/UX development |
-| **Backend Integration** | backend-development, api-scaffolding, database-design | Full-stack patterns |
-| **Quality & Testing** | unit-testing, tdd-workflows, code-review-ai | Ensure production quality |
-| **DevOps & Deploy** | cicd-automation, deployment-strategies, kubernetes-operations | Ship with confidence |
-| **Specialized** | game-development, blockchain-web3, machine-learning-ops | Domain expertise |
+```bash
+claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+claude plugin install design-mastery@libreuiux
+```
 
-### Skills vs Commands vs Agents
+In Grok Build: see [Install in Grok Build](#install-in-grok-build).
 
-| Component | When to Use | Example |
-|-----------|-------------|---------|
-| **Skills** | Need domain knowledge applied to a task | `api-design-principles` - teaches REST best practices |
-| **Commands** | Quick, repeatable actions | `/ui-critique` - get instant design feedback |
-| **Agents** | Complex, multi-step work requiring expertise | `frontend-developer` - builds complete components |
+## Example
+
+```
+/design-mastery:design-audit [screenshot path, URL, code, or description]
+```
+
+Audits a UI against eight design dimensions and returns scored findings with fixes. The `design-mastery` plugin adds 9 skills (`brand-identity`, `brand-systems`, `design-audit`, `design-masters`, `design-movements`, `design-principles`, `premium-landing`, `premium-saas-design`, `style-guide`) and 3 agents (`brand-architect`, `design-master`, `visual-historian`).
 
 ---
 
@@ -88,14 +47,14 @@ LibreUIUX-Claude-Code/
 ### Install from Claude Code
 
 ```
-/plugin marketplace add HermeticOrmus/LibreUIUX-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
 /plugin install design-mastery@libreuiux
 ```
 
 Install any other plugin the same way (`/plugin install accessibility-compliance@libreuiux`), or browse them all with `/plugin`. The same thing from a terminal:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/LibreUIUX-Claude-Code
+claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
 claude plugin install design-mastery@libreuiux
 ```
 
@@ -167,6 +126,72 @@ cd LibreUIUX-Claude-Code
 ```
 
 Contributions: see **[CONTRIBUTING.md](./CONTRIBUTING.md)**. License: **[MIT](./LICENSE)**.
+
+---
+
+> **Skills, Agents, Commands, and Workflows for Modern UI/UX Development with Claude Code**
+
+Stop getting the same outdated, Bootstrap-era designs. This repository provides a comprehensive, layered approach to dramatically improve the UI/UX components Claude Code generates for your projects.
+
+---
+
+## The New Programming Paradigm
+
+In December 2025, Andrej Karpathy observed that programming is being "dramatically refactored":
+
+> *"I've never felt this much behind as a programmer. The profession is being dramatically refactored."*
+>
+> *"New vocabulary: agents, subagents, their prompts, contexts, memory, modes, permissions, tools, plugins, skills, hooks, MCP, LSP, slash commands, workflows, IDE integrations..."*
+
+He described Claude Code as *"the first convincing demonstration of what an LLM Agent looks like"* - a "little spirit/ghost that lives on your computer."
+
+**LibreUIUX provides the skills, agents, commands, and workflows for this new paradigm - focused on UI/UX development.**
+
+### Where LibreUIUX Fits
+
+| New Stack Component | LibreUIUX Provides |
+|---------------------|-------------------|
+| **Skills** | 74 specialized skills (accessibility, animation, design systems, etc.) |
+| **Agents** | 153 agent definitions across the plugins (94 distinct agents; shared ones such as `code-reviewer` ship in several plugins) |
+| **Commands** | 81 slash commands across the plugins (70 distinct) |
+| **Plugins** | 72 installable plugins (frontend, accessibility, design mastery, etc.) |
+| **Hooks** | 3 optional hooks in `libreuiux-hooks` (stack context, secrets-file confirmation, accessibility hints) |
+| **Workflows** | Beginner to advanced learning paths |
+
+This isn't just a prompt library. It's infrastructure for the new way we build software with AI.
+
+---
+
+## What's Included
+
+```
+LibreUIUX-Claude-Code/
+├── 72 Plugins         # Installable from the libreuiux marketplace
+├── 153 Agents         # Task-specialized AI personas (94 distinct)
+├── 81 Commands        # Slash commands for Claude Code (70 distinct)
+├── 74 Skills          # Reusable capability modules
+├── 3 Hooks            # Optional, in the libreuiux-hooks plugin
+├── 3 Skill Levels     # Beginner → Intermediate → Advanced
+└── Templates          # Ready-to-use configurations
+```
+
+### Plugin Categories
+
+| Category | Plugins | Description |
+|----------|---------|-------------|
+| **Frontend & UI** | design-mastery, frontend-mobile-development, accessibility-compliance | Core UI/UX development |
+| **Backend Integration** | backend-development, api-scaffolding, database-design | Full-stack patterns |
+| **Quality & Testing** | unit-testing, tdd-workflows, code-review-ai | Ensure production quality |
+| **DevOps & Deploy** | cicd-automation, deployment-strategies, kubernetes-operations | Ship with confidence |
+| **Specialized** | game-development, blockchain-web3, machine-learning-ops | Domain expertise |
+
+### Skills vs Commands vs Agents
+
+| Component | When to Use | Example |
+|-----------|-------------|---------|
+| **Skills** | Need domain knowledge applied to a task | `api-design-principles` - teaches REST best practices |
+| **Commands** | Quick, repeatable actions | `/ui-critique` - get instant design feedback |
+| **Agents** | Complex, multi-step work requiring expertise | `frontend-developer` - builds complete components |
 
 ---
 
