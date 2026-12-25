@@ -67,14 +67,14 @@ To drop a LibreUIUX `CLAUDE.md` template and config into a project instead, run 
 Grok Build loads the same plugin folders. Add the marketplace and install a plugin from a terminal:
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreUIUX-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
 grok plugin install design-mastery@LibreUIUX-Claude-Code
 ```
 
 Or install one plugin straight from its folder, with no marketplace:
 
 ```bash
-grok plugin install HermeticOrmus/LibreUIUX-Claude-Code#plugins/design-mastery
+grok plugin install Ormus-Solutions/LibreUIUX-Claude-Code#plugins/design-mastery
 ```
 
 From a clone, `./setup.sh --grok` installs every plugin through the `grok` CLI; `--only`, `--list`, and `--uninstall` work the same way. Grok Build uninstalls plugins by name only, and 66 plugin names here are also in [claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development) (both packs take them from wshobson/agents), as is `design-mastery` in [design-mastery-claude-code](https://github.com/HermeticOrmus/design-mastery-claude-code). If you install more than one of these packs, remove one with `./setup.sh --grok --uninstall` rather than `grok plugin uninstall <name>`, which can take the other pack's copy. The `libreuiux-hooks` plugin uses a hook format Grok Build supports, but it has not been verified in a live Grok session yet.
@@ -85,7 +85,7 @@ Version 2.0.0 renames the marketplace from `claude-code-workflows` to `libreuiux
 
 1. Run `/plugin marketplace list` (or `claude plugin marketplace list` in a terminal) and check which repository `claude-code-workflows` points to.
 2. Only if it points to `HermeticOrmus/LibreUIUX-Claude-Code`, remove it: `/plugin marketplace remove claude-code-workflows`. If it points to `wshobson/agents`, leave it alone.
-3. Add this repository again: `/plugin marketplace add HermeticOrmus/LibreUIUX-Claude-Code`, then reinstall what you use as `<plugin>@libreuiux`.
+3. Add this repository again: `/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then reinstall what you use as `<plugin>@libreuiux`.
 
 Prefer the dedicated walkthrough: **[QUICK_START.md](./QUICK_START.md)** (about 5 minutes).
 
@@ -94,14 +94,14 @@ Prefer the dedicated walkthrough: **[QUICK_START.md](./QUICK_START.md)** (about 
 **Path 1: Drop-in CLAUDE.md** (fastest — recommended)
 ```bash
 cd your-project
-curl -fsSL https://raw.githubusercontent.com/HermeticOrmus/LibreUIUX-Claude-Code/main/templates/CLAUDE.modern-webapp.md -o CLAUDE.md
+curl -fsSL https://raw.githubusercontent.com/Ormus-Solutions/LibreUIUX-Claude-Code/main/templates/CLAUDE.modern-webapp.md -o CLAUDE.md
 claude
 ```
 
 **Path 2: Just want better prompts?** (5 minutes)
 ```bash
 # Browse beginner prompts after cloning
-git clone --depth 1 https://github.com/HermeticOrmus/LibreUIUX-Claude-Code.git
+git clone --depth 1 https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code.git
 cat LibreUIUX-Claude-Code/beginner/prompts/modern-button.md
 ```
 
@@ -120,7 +120,7 @@ cp plugins/design-mastery/agents/* your-project/.claude/agents/
 
 **Path 5: Full installation**
 ```bash
-git clone https://github.com/HermeticOrmus/LibreUIUX-Claude-Code.git
+git clone https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code.git
 cd LibreUIUX-Claude-Code
 # see QUICK_START.md and beginner/README.md
 ```
