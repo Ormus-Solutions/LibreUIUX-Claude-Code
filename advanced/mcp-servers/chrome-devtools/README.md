@@ -177,9 +177,9 @@ The `<code>` element has the class `whitespace-pre-wrap`, so the line break afte
 
 9 x 24 + 32 = 248. The second `take_screenshot` showed the box starting at `bg-blue-600 (#2563EB)` and ending at `focus:ring-4 focus:ring-blue-100`, all nine lines inside it, nothing cut off.
 
-**Watch for:** two more things the same session surfaced without being asked. `list_console_messages` returned four entries: the Tailwind CDN warning that it should not be used in production, two form-field issues (no label; no id or name), and a 404. `list_network_requests` named the 404: `favicon.ico`. A screenshot shows none of that.
+**Watch for:** two more things the same session surfaced without being asked. They were read on the first load, before the fix. `list_console_messages` returned four entries: the Tailwind CDN warning that it should not be used in production, two form-field issues (no label; no id or name), and a 404. `list_network_requests` named the 404: `favicon.ico`. A screenshot shows none of that. After the reload the same two calls returned three console entries and two requests: the browser did not ask for `favicon.ico` again, so the 404 was gone from both lists. Read them before you reload.
 
-**Also watch for:** the page loads Tailwind from its CDN, so the browser needs network access for the styles to appear. And the script that ran this example did not declare MCP roots, so the server limited file writes (the `filePath` of `take_screenshot`) to the OS temp directory; its help lists `--allowUnrestrictedPaths` for that.
+**Also watch for:** the page loads Tailwind from its CDN, so the browser needs network access for the styles to appear. And the script that ran this example did not declare MCP roots, so the server limited file writes (the `filePath` of `take_screenshot`) to the OS temp directory; a `filePath` anywhere else was refused with `Access denied`. To save screenshots in a folder of your own, pass `--workspace <dir>` (the help lists it as `--filesystemRoot, --workspace`: "A directory that filesystem tools are allowed to access"); with it the same call saved the file there. The help still lists `--allowUnrestrictedPaths`, marked deprecated, and that one lifts the restriction for every path instead of opening one folder.
 
 ## What You've Learned
 
