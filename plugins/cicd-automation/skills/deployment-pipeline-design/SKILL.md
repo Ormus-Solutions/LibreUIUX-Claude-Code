@@ -97,8 +97,6 @@ stages:
               instructions: 'Review staging metrics before approving'
 ```
 
-**Reference:** See `assets/approval-gate-template.yml`
-
 ## Deployment Strategies
 
 ### 1. Rolling Deployment
@@ -346,11 +344,6 @@ kubectl rollout undo deployment/my-app --to-revision=3
       exit 1
     fi
 ```
-
-## Reference Files
-
-- `references/pipeline-orchestration.md` - Complex pipeline patterns
-- `assets/approval-gate-template.yml` - Approval workflow templates
 
 ## Related Skills
 

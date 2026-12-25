@@ -2,6 +2,15 @@
 
 > End-to-end performance optimization, observability infrastructure, and frontend development with modern React and monitoring stacks.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install application-performance@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install application-performance@libreuiux`.
+
 ## Overview
 
 This plugin provides a comprehensive performance engineering toolkit spanning frontend, backend, and infrastructure layers. It combines a modern frontend developer agent (React 19, Next.js 15), a production-grade observability engineer for monitoring stacks, and a performance engineer for profiling, load testing, and caching architecture. Use it when optimizing application speed, building monitoring infrastructure, creating frontend components, or establishing SLI/SLO frameworks.
@@ -35,7 +44,7 @@ Success criteria: P50 < 200ms, P95 < 1s, P99 < 2s, Core Web Vitals passing (LCP 
 ## Usage
 
 ```bash
-claude plugin install application-performance
+claude plugin install application-performance@libreuiux
 ```
 
 Example workflows:

@@ -2,6 +2,15 @@
 
 > Multi-agent workflow coordination, context management, and AI agent performance optimization.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install agent-orchestration@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install agent-orchestration@libreuiux`.
+
 ## Overview
 
 This plugin provides the infrastructure for orchestrating multiple AI agents working together on complex tasks. It covers dynamic context engineering with vector databases and knowledge graphs, systematic agent performance improvement through prompt engineering and A/B testing, and architectural patterns for delegating UI/UX work to specialized agent swarms. Use it when single-agent approaches hit their limits and you need coordinated multi-agent workflows.
@@ -35,7 +44,7 @@ This plugin operates at the meta-level of AI development -- optimizing the agent
 ## Usage
 
 ```bash
-claude plugin install agent-orchestration
+claude plugin install agent-orchestration@libreuiux
 ```
 
 Common workflows:

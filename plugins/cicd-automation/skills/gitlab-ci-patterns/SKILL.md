@@ -246,11 +246,6 @@ trigger-child:
     strategy: depend
 ```
 
-## Reference Files
-
-- `assets/gitlab-ci.yml.template` - Complete pipeline template
-- `references/pipeline-stages.md` - Stage organization patterns
-
 ## Best Practices
 
 1. **Use specific image tags** (node:20, not node:latest)

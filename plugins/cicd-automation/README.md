@@ -4,25 +4,34 @@
 
 **CI/CD Automation** provides:
 - **4 Skills** - GitHub Actions, GitLab CI, secrets management, pipeline design
-- **1 Agent** - CI/CD specialist
-- **1 Command** - Pipeline scaffolding
+- **5 Agents** - Cloud architecture, deployment, Kubernetes, Terraform, troubleshooting
+- **1 Command** - Workflow automation
 
 **Result**: Automated, secure, fast deployment pipelines.
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install cicd-automation@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install cicd-automation@libreuiux`.
+
 ## Quick Start
 
 ### Invoke the Agent
 ```
-@cicd-specialist set up GitHub Actions for a Python project
-@cicd-specialist create GitLab CI with staging and production
-@cicd-specialist implement blue-green deployment pipeline
+@deployment-engineer set up GitHub Actions for a Python project
+@deployment-engineer create GitLab CI with staging and production
+@deployment-engineer implement blue-green deployment pipeline
 ```
 
 ### Use Commands
 ```
-/cicd-scaffold github-actions --language python --deploy vercel
+/cicd-automation:workflow-automate GitHub Actions pipeline for a Python project that deploys to Vercel
 ```
 
 ---
@@ -241,10 +250,14 @@ cicd-automation/
 │       └── SKILL.md                       # Pipeline architecture
 │
 ├── commands/                              # Slash commands
-│   └── cicd-scaffold.md                   # Pipeline scaffolding
+│   └── workflow-automate.md               # Workflow automation
 │
 └── agents/                                # Specialist agents
-    └── cicd-specialist.md                 # CI/CD expert
+    ├── cloud-architect.md                 # Cloud architecture
+    ├── deployment-engineer.md             # CI/CD pipelines and deployments
+    ├── devops-troubleshooter.md           # Incident debugging
+    ├── kubernetes-architect.md            # Kubernetes and GitOps
+    └── terraform-specialist.md            # Terraform and OpenTofu
 ```
 
 ---
@@ -255,7 +268,7 @@ cicd-automation/
 ```
 User: Set up CI/CD for a Python FastAPI project deploying to Fly.io
 
-@cicd-specialist creates:
+@deployment-engineer creates:
 1. .github/workflows/ci.yml
    - Run on push and PR
    - Set up Python with uv
@@ -275,7 +288,7 @@ User: Set up CI/CD for a Python FastAPI project deploying to Fly.io
 ```
 User: Create CI for a monorepo with frontend and backend
 
-@cicd-specialist designs:
+@deployment-engineer designs:
 1. Path-based triggers
    - frontend/** -> frontend tests + deploy
    - backend/** -> backend tests + deploy
@@ -295,7 +308,7 @@ User: Create CI for a monorepo with frontend and backend
 ```
 User: Add security scanning to our pipeline
 
-@cicd-specialist adds:
+@deployment-engineer adds:
 1. SAST (Static Analysis)
    - Semgrep for code patterns
    - CodeQL for deep analysis

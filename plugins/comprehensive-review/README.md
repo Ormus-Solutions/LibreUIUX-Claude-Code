@@ -2,6 +2,15 @@
 
 > Multi-agent orchestrated code review covering architecture, security, code quality, and pull request enhancement in coordinated phases.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install comprehensive-review@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install comprehensive-review@libreuiux`.
+
 ## Overview
 
 The Comprehensive Review plugin is the most thorough review option in the collection. It orchestrates multiple specialized agents across sequential phases -- architecture and code quality analysis run in parallel, followed by security auditing, with each phase building on the findings of the previous. Use this plugin for critical releases, security-sensitive code, or when you need a complete assessment that covers architecture, code quality, security, testing, and documentation in a single workflow.

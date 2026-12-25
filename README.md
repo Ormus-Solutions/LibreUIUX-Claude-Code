@@ -5,7 +5,7 @@
 <h1 align="center">LibreUIUX Claude Code</h1>
 
 <p align="center">
-  A plugin marketplace for Claude Code and Grok Build, focused on UI/UX: 71 plugins, 152 agents, 76 commands, 74 skills, 3 hooks.
+  A plugin marketplace for Claude Code and Grok Build, focused on UI/UX: 72 plugins, 153 agents, 81 commands, 74 skills, 3 hooks.
 </p>
 
 <p align="center">
@@ -152,9 +152,9 @@ He described Claude Code as *"the first convincing demonstration of what an LLM 
 | New Stack Component | LibreUIUX Provides |
 |---------------------|-------------------|
 | **Skills** | 74 specialized skills (accessibility, animation, design systems, etc.) |
-| **Agents** | 152 agent definitions across the plugins (93 distinct agents; shared ones such as `code-reviewer` ship in several plugins) |
-| **Commands** | 76 slash commands across the plugins (65 distinct) |
-| **Plugins** | 71 installable plugins (frontend, accessibility, design mastery, etc.) |
+| **Agents** | 153 agent definitions across the plugins (94 distinct agents; shared ones such as `code-reviewer` ship in several plugins) |
+| **Commands** | 81 slash commands across the plugins (70 distinct) |
+| **Plugins** | 72 installable plugins (frontend, accessibility, design mastery, etc.) |
 | **Hooks** | 3 optional hooks in `libreuiux-hooks` (stack context, secrets-file confirmation, accessibility hints) |
 | **Workflows** | Beginner to advanced learning paths |
 
@@ -166,9 +166,9 @@ This isn't just a prompt library. It's infrastructure for the new way we build s
 
 ```
 LibreUIUX-Claude-Code/
-├── 71 Plugins         # Installable from the libreuiux marketplace
-├── 152 Agents         # Task-specialized AI personas (93 distinct)
-├── 76 Commands        # Slash commands for Claude Code (65 distinct)
+├── 72 Plugins         # Installable from the libreuiux marketplace
+├── 153 Agents         # Task-specialized AI personas (94 distinct)
+├── 81 Commands        # Slash commands for Claude Code (70 distinct)
 ├── 74 Skills          # Reusable capability modules
 ├── 3 Hooks            # Optional, in the libreuiux-hooks plugin
 ├── 3 Skill Levels     # Beginner → Intermediate → Advanced
@@ -279,7 +279,7 @@ This repository provides solutions for **all skill levels**:
 LibreUIUX-Claude-Code/
 ├── README.md                          # You are here
 │
-├── plugins/                           # 71 installable plugins
+├── plugins/                           # 72 installable plugins
 │   ├── design-mastery/               # UI/UX design expertise
 │   │   ├── agents/                   # Specialized AI agents
 │   │   ├── commands/                 # Slash commands
@@ -289,7 +289,7 @@ LibreUIUX-Claude-Code/
 │   ├── backend-development/          # APIs, databases, architecture
 │   ├── cicd-automation/              # Deployment, pipelines, DevOps
 │   ├── libreuiux-hooks/              # Optional hooks (session context, secrets, a11y hints)
-│   └── ... (65 more plugins)         # See full list below
+│   └── ... (66 more plugins)         # See full list below
 │
 ├── beginner/                          # Start here if new
 │   ├── README.md                      # Beginner guide overview
@@ -335,7 +335,7 @@ LibreUIUX-Claude-Code/
         └── ui-synth.md
 ```
 
-### All 71 Plugins
+### All 72 Plugins
 
 <details>
 <summary>Click to expand full plugin list</summary>
@@ -410,6 +410,7 @@ LibreUIUX-Claude-Code/
 | systems-programming | Low-level dev |
 | tdd-workflows | Test-driven dev |
 | team-collaboration | Team processes |
+| ui-commands \* | UI slash commands (modern, critique, responsive, review, synth) and the synthesis-master agent |
 | unit-testing | Testing strategies |
 | vibe-coding \* | Rapid AI-assisted prototyping |
 | web-scripting | Scraping, automation |
@@ -648,7 +649,7 @@ If this helps you build better UIs with Claude Code, give us a star! It helps ot
 
 ## Acknowledgments
 
-66 of the 71 plugins here derive from **[wshobson/agents](https://github.com/wshobson/agents)** by **[Seth Hobson](https://github.com/wshobson)**, the Claude Code plugin marketplace this repository was forked from, released under the MIT License. The engineering plugins (backend, testing, DevOps, security, languages, and more), their agents, commands, and skills are his work and that of the wshobson/agents contributors, including Ryan Snodgrass. LibreUIUX adds the UI/UX layer on top: design-mastery, archetypal-alchemy, mcp-integrations, vibe-coding, libreuiux-hooks, the learning paths, and the templates. [NOTICE.md](./NOTICE.md) has the full list and the upstream license.
+66 of the 72 plugins here derive from **[wshobson/agents](https://github.com/wshobson/agents)** by **[Seth Hobson](https://github.com/wshobson)**, the Claude Code plugin marketplace this repository was forked from, released under the MIT License. The engineering plugins (backend, testing, DevOps, security, languages, and more), their agents, commands, and skills are his work and that of the wshobson/agents contributors, including Ryan Snodgrass. LibreUIUX adds the UI/UX layer on top: design-mastery, archetypal-alchemy, mcp-integrations, vibe-coding, libreuiux-hooks, ui-commands, the learning paths, and the templates. [NOTICE.md](./NOTICE.md) has the full list and the upstream license.
 
 ---
 

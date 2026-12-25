@@ -2,6 +2,15 @@
 
 > Complete migration toolkit with architects, modernizers, migration commands, and hands-on skills for Angular, React, database, and dependency upgrades.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install framework-migration@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install framework-migration@libreuiux`.
+
 ## Overview
 
 The framework-migration plugin is the most comprehensive migration toolkit in the collection, combining agents, commands, and skills. Use it when migrating between frameworks (AngularJS to Angular, class components to hooks), upgrading major dependencies, modernizing legacy codebases with the strangler fig pattern, performing database migrations across ORMs, or transitioning between API paradigms (REST to GraphQL). It provides both high-level architectural guidance and hands-on code transformation patterns.

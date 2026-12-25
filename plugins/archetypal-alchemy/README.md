@@ -10,6 +10,15 @@
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install archetypal-alchemy@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install archetypal-alchemy@libreuiux`.
+
 ## Quick Start
 
 ### Generate Components
@@ -296,8 +305,8 @@ Found a powerful new combination? Discovered a refinement to an archetype mappin
 
 ### Related Plugins
 - **design-mastery** - Timeless design principles and masters
-- **modern-uiux** - Contemporary component patterns
-- **accessibility-first** - Ensure archetypal designs remain inclusive
+- **frontend-mobile-development** - Frontend UI and mobile implementation
+- **accessibility-compliance** - Ensure archetypal designs remain inclusive
 
 ---
 

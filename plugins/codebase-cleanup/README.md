@@ -2,6 +2,15 @@
 
 > Agents and commands for identifying and resolving code quality issues, technical debt, and dependency vulnerabilities.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install codebase-cleanup@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install codebase-cleanup@libreuiux`.
+
 ## Overview
 
 The Codebase Cleanup plugin provides a comprehensive toolkit for maintaining healthy codebases. It combines AI-powered code review with automated dependency auditing, technical debt analysis, and structured refactoring workflows. Use this plugin when a project has accumulated quality issues, outdated dependencies, or needs a systematic approach to reducing complexity and improving maintainability.

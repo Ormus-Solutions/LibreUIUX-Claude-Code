@@ -2,6 +2,15 @@
 
 > Expert agent for Elixir development with OTP patterns, Phoenix LiveView, and fault-tolerant distributed systems on the BEAM VM.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install functional-programming@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install functional-programming@libreuiux`.
+
 ## Overview
 
 This plugin provides specialized expertise for functional programming with Elixir. It covers OTP design patterns (GenServer, Supervisor, Application), the Phoenix web framework with LiveView for real-time features, Ecto for database interactions, and concurrent/distributed programming on the BEAM VM. Use it when building fault-tolerant services, designing supervision trees, working with Phoenix contexts, or optimizing BEAM performance.

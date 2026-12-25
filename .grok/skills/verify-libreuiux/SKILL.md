@@ -5,7 +5,7 @@ description: Install the LibreUIUX-Claude-Code plugin pack the way a user does, 
 
 # Verify LibreUIUX-Claude-Code
 
-LibreUIUX-Claude-Code is a plugin library, not a running app: 71 plugins under `plugins/`, published as the `libreuiux` marketplace. Its user surface is the install. A user adds this repo as a plugin marketplace in Claude Code or Grok Build, installs plugins from it (or runs `./setup.sh` from a clone), and then uses the skills, commands, agents and hooks those plugins bring. This skill drives that path in throwaway configs, so a proof never touches your own Claude Code config or Grok home.
+LibreUIUX-Claude-Code is a plugin library, not a running app: 72 plugins under `plugins/`, published as the `libreuiux` marketplace. Its user surface is the install. A user adds this repo as a plugin marketplace in Claude Code or Grok Build, installs plugins from it (or runs `./setup.sh` from a clone), and then uses the skills, commands, agents and hooks those plugins bring. This skill drives that path in throwaway configs, so a proof never touches your own Claude Code config or Grok home.
 
 Helper (executable, bash; needs `claude`, `grok`, `jq` and `git`): `.grok/skills/verify-libreuiux/bin/control-libreuiux`
 

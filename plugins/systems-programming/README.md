@@ -2,6 +2,15 @@
 
 > Agents for C, C++, Go, and Rust development with a command for Rust project scaffolding.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install systems-programming@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install systems-programming@libreuiux`.
+
 ## Overview
 
 This plugin covers the four major systems programming languages with dedicated expert agents for each. It spans low-level C for embedded systems and kernel work, modern C++ with RAII and templates, Go for concurrent services and cloud-native applications, and Rust for memory-safe high-performance systems. Use this plugin when building performance-critical software, working with system calls, managing memory directly, or developing compiled applications and services.
@@ -31,7 +40,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install systems-programming
+claude plugin install systems-programming@libreuiux
 ```
 
 The agents activate when working with their respective languages. Use the `rust-project` command to scaffold new Rust applications:

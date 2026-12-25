@@ -2,6 +2,15 @@
 
 > Compliance-aware HR operations and legal document generation for hiring, onboarding, policies, performance management, and regulatory texts.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install hr-legal-compliance@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install hr-legal-compliance@libreuiux`.
+
 ## Overview
 
 This plugin provides two complementary agents for human resources and legal documentation needs. The HR agent delivers structured, bias-mitigated templates for hiring, onboarding, PTO policies, performance reviews, and employee relations across multiple jurisdictions. The legal agent drafts privacy policies, terms of service, and compliance documentation for technology products. Use these agents when creating job descriptions, interview kits, employee policies, privacy policies, or any documentation that requires legal and regulatory awareness. Both agents include clear disclaimers that their output is not legal advice and recommend consulting qualified counsel.

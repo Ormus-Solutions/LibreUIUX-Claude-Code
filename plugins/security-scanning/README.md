@@ -2,6 +2,15 @@
 
 > Static analysis (SAST), dependency vulnerability scanning, security hardening, and DevSecOps pipeline integration.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install security-scanning@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install security-scanning@libreuiux`.
+
 ## Overview
 
 This plugin provides comprehensive security scanning across the application stack. A security auditor agent coordinates with three specialized commands for SAST analysis, dependency scanning, and defense-in-depth hardening. A SAST configuration skill provides detailed setup guidance for Semgrep, SonarQube, and CodeQL. Together they cover vulnerability detection, supply chain security (SBOM generation), remediation planning, and multi-phase security hardening orchestration.

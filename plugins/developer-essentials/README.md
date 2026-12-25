@@ -8,6 +8,15 @@ This plugin provides foundational knowledge that Claude automatically references
 
 ---
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install developer-essentials@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install developer-essentials@libreuiux`.
+
 ## The 8 Essential Skills
 
 | # | Skill | What It Covers |

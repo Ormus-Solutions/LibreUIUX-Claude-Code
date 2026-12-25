@@ -102,8 +102,6 @@ Design effective Grafana dashboards for monitoring applications, infrastructure,
 }
 ```
 
-**Reference:** See `assets/api-dashboard.json`
-
 ## Panel Types
 
 ### 1. Stat Panel (Single Value)
@@ -291,8 +289,6 @@ providers:
 - Pod count by namespace
 - Node status
 
-**Reference:** See `assets/infrastructure-dashboard.json`
-
 ### Database Dashboard
 
 **Key Panels:**
@@ -303,8 +299,6 @@ providers:
 - Database size
 - Replication lag
 - Slow queries
-
-**Reference:** See `assets/database-dashboard.json`
 
 ### Application Dashboard
 
@@ -355,13 +349,6 @@ resource "grafana_folder" "monitoring" {
     - "dashboards/*.json"
   notify: restart grafana
 ```
-
-## Reference Files
-
-- `assets/api-dashboard.json` - API monitoring dashboard
-- `assets/infrastructure-dashboard.json` - Infrastructure dashboard
-- `assets/database-dashboard.json` - Database monitoring dashboard
-- `references/dashboard-design.md` - Dashboard design guide
 
 ## Related Skills
 

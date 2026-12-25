@@ -2,6 +2,15 @@
 
 > Production observability stack with Prometheus, Grafana, distributed tracing, SLO frameworks, and infrastructure monitoring.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install observability-monitoring@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install observability-monitoring@libreuiux`.
+
 ## Overview
 
 This plugin provides a complete observability and monitoring toolkit spanning metrics collection, visualization, distributed tracing, SLI/SLO frameworks, database optimization, and network engineering. Four specialized agents handle different infrastructure domains, two multi-agent commands orchestrate complex setups, and four skills provide detailed configuration guidance for the core observability tools.

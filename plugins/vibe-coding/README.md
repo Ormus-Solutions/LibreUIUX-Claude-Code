@@ -2,6 +2,15 @@
 
 > A skill for rapid UI prototyping with disposable code, fast iteration loops, and the "vibe coding" philosophy.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install vibe-coding@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install vibe-coding@libreuiux`.
+
 ## Overview
 
 This plugin embraces the "vibe coding" approach to development -- rapid, throwaway prototyping where speed of learning matters more than code quality. It provides a comprehensive skill for building ephemeral UI prototypes, exploring design spaces with variant explosions, and knowing when to switch from vibe mode to craft mode. Use this plugin during discovery phases, when validating UI concepts with stakeholders, or when you need to quickly explore multiple design directions before committing to production code.
@@ -25,7 +34,7 @@ _None (directories exist but are empty)_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install vibe-coding
+claude plugin install vibe-coding@libreuiux
 ```
 
 The rapid-prototyping skill activates when you're exploring UI concepts or asking for quick visual prototypes. It guides the approach: use React + Tailwind + Vite for fastest iteration, keep everything in single files with mock data, set iteration limits (3-5 rounds), and delete freely knowing regeneration is instant with AI assistance.

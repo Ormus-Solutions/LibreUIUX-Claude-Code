@@ -4,12 +4,21 @@
 
 **Python Development** provides:
 - **5 Skills** - Async patterns, testing, packaging, performance, uv
-- **1 Agent** - Python development expert
+- **3 Agents** - Python, FastAPI and Django experts
 - **1 Command** - Python project scaffolding
 
 **Result**: Production-ready Python code with modern tooling.
 
 ---
+
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install python-development@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install python-development@libreuiux`.
 
 ## Quick Start
 
@@ -161,6 +170,8 @@ python-development/
 │   └── python-scaffold.md                 # Project scaffolding
 │
 └── agents/                                # Specialist agents
+    ├── django-pro.md                      # Django expert agent
+    ├── fastapi-pro.md                     # FastAPI expert agent
     └── python-pro.md                      # Python expert agent
 ```
 

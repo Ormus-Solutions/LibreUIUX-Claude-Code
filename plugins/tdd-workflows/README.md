@@ -2,6 +2,15 @@
 
 > Agents and commands for disciplined test-driven development with strict red-green-refactor cycle enforcement.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code
+/plugin install tdd-workflows@libreuiux
+```
+
+Or from a terminal: `claude plugin marketplace add Ormus-Solutions/LibreUIUX-Claude-Code`, then `claude plugin install tdd-workflows@libreuiux`.
+
 ## Overview
 
 This plugin provides a complete TDD workflow system with a dedicated orchestrator agent, a code review agent, and four commands that map to the phases of test-driven development. It enforces the red-green-refactor discipline, coordinates multi-agent TDD workflows, and tracks TDD metrics. Use this plugin when implementing features test-first, refactoring with confidence, or establishing TDD practices across a project.
@@ -33,7 +42,7 @@ _None_
 Install this plugin into your Claude Code project:
 
 ```bash
-claude plugin install tdd-workflows
+claude plugin install tdd-workflows@libreuiux
 ```
 
 Run a complete TDD cycle for a feature:

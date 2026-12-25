@@ -85,7 +85,7 @@ Changes made in this repository to those plugins:
 
 ## Original plugins
 
-`design-mastery`, `archetypal-alchemy`, `mcp-integrations`, `vibe-coding`, and `libreuiux-hooks` are original to this repository, as are the learning paths (`beginner/`, `intermediate/`, `advanced/`), `templates/`, `resources/`, `hooks/`, and the root `.claude/` commands and agent.
+`design-mastery`, `archetypal-alchemy`, `mcp-integrations`, `vibe-coding`, `libreuiux-hooks`, and `ui-commands` are original to this repository, as are the learning paths (`beginner/`, `intermediate/`, `advanced/`), `templates/`, `resources/`, `hooks/`, and the root `.claude/` commands and agent.
 
 ## Upstream license
 

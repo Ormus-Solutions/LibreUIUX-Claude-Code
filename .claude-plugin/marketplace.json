@@ -5,7 +5,7 @@
     "url": "https://github.com/HermeticOrmus"
   },
   "metadata": {
-    "description": "LibreUIUX: 71 Claude Code plugins for UI/UX-centered development. 5 are original (design-mastery, archetypal-alchemy, mcp-integrations, vibe-coding, libreuiux-hooks) and 66 engineering plugins are derived from wshobson/agents (MIT, Seth Hobson).",
+    "description": "LibreUIUX: 72 Claude Code plugins for UI/UX-centered development. 6 are original (design-mastery, archetypal-alchemy, mcp-integrations, vibe-coding, libreuiux-hooks, ui-commands) and 66 engineering plugins are derived from wshobson/agents (MIT, Seth Hobson).",
     "version": "2.1.0"
   },
   "plugins": [
@@ -1525,6 +1525,30 @@
         "design-systems",
         "ui-ux",
         "wcag"
+      ],
+      "category": "design"
+    },
+    {
+      "name": "ui-commands",
+      "source": "./plugins/ui-commands",
+      "description": "Five UI slash commands (ui-modern, ui-critique, ui-responsive, ui-review, ui-synth) and the synthesis-master agent, packaged from the repository's root .claude folder so a plugin install delivers them.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Diego Bodart",
+        "url": "https://github.com/HermeticOrmus"
+      },
+      "homepage": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code",
+      "repository": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code",
+      "license": "MIT",
+      "keywords": [
+        "ui-ux",
+        "slash-commands",
+        "design-critique",
+        "responsive-design",
+        "ui-review",
+        "component-generation",
+        "orchestration",
+        "tailwind"
       ],
       "category": "design"
     }
